@@ -465,10 +465,10 @@
     <div class="ah">&#9670; Cosa decide i prossimi 90 giorni</div>
     <div class="alerts">
       <!-- ALERT-RINNOVI-START (scritto da motore/cockpit_orizzonte.py) --><div class="alert bad"><span class="adot"></span><span class="atx"><b>43% del ricorrente va al bivio nei prossimi 90 giorni:</b> &#8364;4.750 di MRR su &#8364;11.067 scade fra 6/1 e 24/2 (Chirico, Micheloni, Capuano, Drago, Leonardis, Pentassuglia). Al tasso di rinnovo attuale (78,3%) il rischio ponderato &#232; &#8364;1.033 al mese</span><span class="atag">Rinnovi</span></div><!-- ALERT-RINNOVI-END -->
-      <!-- ALERT-CASSA-START (scritto da motore/cockpit_statici.py) --><div class="alert warn"><span class="adot"></span><span class="atx"><b>Cassa:</b> in banca &#8364;10.307, spendibile &#8364;9.529 dopo le provvigioni dovute. Solo con le rate firmate il minimo a 13 settimane &#232; &#8364;5.190 (19 feb-25 feb); con l'ipotesi di vendita dello scenario C il minimo &#232; &#8364;8.894</span><span class="atag">Cassa</span></div><!-- ALERT-CASSA-END -->
+      <!-- ALERT-CASSA-START (scritto da motore/cockpit_statici.py) --><div class="alert warn"><span class="adot"></span><span class="atx"><b>Cassa:</b> in banca &#8364;10.307, spendibile &#8364;9.529 dopo le provvigioni dovute. Solo con le rate firmate il minimo a 13 settimane &#232; &#8364;4.379 (19 feb-25 feb); con lo scenario operativo (vendite a rate) il minimo &#232; &#8364;8.647</span><span class="atag">Cassa</span></div><!-- ALERT-CASSA-END -->
       <!-- ALERT-CRUSCOTTO-START (scritto da motore/cockpit_cruscotto.py) --><div class="alert bad"><span class="adot"></span><span class="atx"><b>Target FASE 1:</b> mancano &#8364;5.492 di MRR a regime</span><span class="atag">Crescita</span></div><div class="alert warn"><span class="adot"></span><span class="atx"><b>3&#176; apt fatti fuori target:</b> 4 contro ~5,0 (Settimana 22 &#8594; 29 nov)</span><span class="atag">Settimana</span></div><div class="alert warn"><span class="adot"></span><span class="atx"><b>CPL medio clienti fuori target:</b> &#8364;27,55 contro &lt; &#8364;25 (Settimana 22 &#8594; 29 nov)</span><span class="atag">Settimana</span></div><div class="alert warn"><span class="adot"></span><span class="atx"><b>Apt fatti dai clienti fuori target:</b> 0 contro ~19,6 (Settimana 22 &#8594; 29 nov)</span><span class="atag">Settimana</span></div><!-- ALERT-CRUSCOTTO-END -->
       <div class="alert bad"><span class="adot"></span><span class="atx"><b>Obiettivo ancora lontano:</b> 14 clienti attivi su 112. Ne mancano 98, con avanzamento del 12,5%</span><span class="atag">Crescita</span></div>
-      <div class="alert warn"><span class="adot"></span><span class="atx"><b>Collo del funnel al 3&#176; appuntamento:</b> solo il 58,6% dei 2&#176; apt arriva al 3&#176; (soglia 61%), e il 12,7% si chiude (soglia 25%)</span><span class="atag">Vendite</span></div>
+      <div class="alert warn"><span class="adot"></span><span class="atx"><b>Collo del funnel al 3&#176; appuntamento:</b> solo il 59,7% dei 2&#176; apt arriva al 3&#176; (soglia 61%), e il 12,7% si chiude (soglia 25%)</span><span class="atag">Vendite</span></div>
       <div class="alert warn"><span class="adot"></span><span class="atx"><b>Garanzia da onorare:</b> apt investitori +100k a 9/30. &#200; la garanzia scritta nel contratto su cui si gioca ogni rinnovo</span><span class="atag">Delivery</span></div>
     </div>
   </div>
@@ -672,7 +672,7 @@
       <div class="kpi"><span class="rail blue"></span><div class="lab">MRR nuovo &#183; nov</div><div class="val blue tnum">&#8364;2.700</div><div class="sub">competenza avvio delivery (regola del 5) &#183; partiti: Capuano (10/11, &#8364;900), Drago (23/11, &#8364;900), Pentassuglia (24/11, &#8364;900) &#183; restano firmati: Pesce, Ferrigno, Tocci, il loro MRR entra all&#8217;avvio</div></div>
       <div class="kpi" id="kpi-incassato-vendite"><span class="rail jade"></span><div class="lab">Incassato &#183; nov</div><div class="val tnum">&#8364;3.550</div><div class="sub">Fonte: Bilancio Buyer AME, tab Ricavi, mese contabile</div></div>
       <div class="kpi"><span class="rail slate"></span><div class="lab">Chiusure &#183; nov</div><div class="val tnum">3</div><div class="sub">mese dell&#8217;incasso (regola del 5) &#183; fonte KPI Direzione Vendite</div></div>
-      <div class="kpi"><span class="rail jade"></span><div class="lab">Close rate demo</div><div class="val tnum">25%</div><div class="sub">3 chiusure su 12 demo &#183; target 20% &#183; sopra soglia</div></div>
+      <div class="kpi"><span class="rail jade"></span><div class="lab">Close rate demo</div><div class="val tnum">21%</div><div class="sub">3 chiusure su 14 demo &#183; target 20% &#183; sopra soglia</div></div>
     </div>
     <div class="grid2">
       <div class="card">
@@ -943,7 +943,7 @@ function drawVenditeTrend(){
 
 /* ---------- RATE & RINNOVI ---------- */
 const rate=[
-  /* Scritto da motore/cockpit_statici.py il 01/12/2026 dallo Scadenzario (righe Da incassare). Non modificare a mano. */
+  /* Scritto da motore/cockpit_statici.py il 02/12/2026 dallo Scadenzario (righe Da incassare). Non modificare a mano. */
   {n:"Gianluca Capuano",desc:"Trimestrale CF (€2.700): pagamento 2 di 3",v:900,due:"10/12/2026"},
   {n:"Riccardo Pentassuglia",desc:"Trimestrale CF (2.700): pagamento 2 di 2",v:1350,due:"12/12/2026"},
   {n:"Marco Pesce",desc:"Annuale ORO (8.800): residuo 1 di 2",v:4150,due:"22/12/2026"},
