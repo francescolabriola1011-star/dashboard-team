@@ -878,7 +878,7 @@ function renderFunnel(){
   const host=clear("funnel");if(!host)return;
   /* Mese contabile: settembre. Fonte: Scorecard "Consuntivo mese" F21:K30.
      Aggiornato il 12/09/2026: 29 lead, 5 discovery, 3 demo e 1 chiusura. */
-  const stages=[{k:"Lead",v:94,c:"--blue"},{k:"Discovery",v:27,c:"--violet"},{k:"Demo",v:14,c:"--amber"},{k:"Chiusi",v:3,c:"--jade"}];
+  const stages=[{k:"Lead",v:94,c:"--blue"},{k:"Discovery",v:28,c:"--violet"},{k:"Demo",v:16,c:"--amber"},{k:"Chiusi",v:3,c:"--jade"}];
   /* 25/9/2026: allineati al Report Mensile Acquisizione, tab TOTALE riga Settembre
      (fonte canonica del consuntivo mese). Prima: 80/14/18/2, presi a mano dalla
      Bussola della Scorecard, che non era stata ricopiata dal Report. */
@@ -897,12 +897,12 @@ function renderFunnel(){
 function renderSemafori(){
   const host=clear("semafori");if(!host)return;
   const rows=[
-    {k:"CR lead \u2192 2\u00b0 apt",v:"34,8%",t:"soglia 18%",s:"good"},
-    {k:"CR 2\u00b0 \u2192 3\u00b0 apt",v:"59,8%",t:"soglia 61%",s:"good"},
-    {k:"Show rate discovery",v:"61,9%",t:"soglia 60%",s:"good"},
-    {k:"Show rate demo",v:"68,1%",t:"soglia 70%",s:"good"},
-    {k:"Close rate discovery",v:"11,6%",t:"soglia 25%",s:"bad"},
-    {k:"Close rate demo",v:"19,4%",t:"soglia 30%",s:"bad"},
+    {k:"CR lead \u2192 2\u00b0 apt",v:"35,6%",t:"soglia 18%",s:"good"},
+    {k:"CR 2\u00b0 \u2192 3\u00b0 apt",v:"58,9%",t:"soglia 61%",s:"good"},
+    {k:"Show rate discovery",v:"63,6%",t:"soglia 60%",s:"good"},
+    {k:"Show rate demo",v:"68,3%",t:"soglia 70%",s:"good"},
+    {k:"Close rate discovery",v:"11,3%",t:"soglia 25%",s:"bad"},
+    {k:"Close rate demo",v:"19,2%",t:"soglia 30%",s:"bad"},
   ];
   const lab={good:"OK",warn:"Attenzione",bad:"Sotto"};
   rows.forEach(r=>{const d=document.createElement("div");d.className="statrow";
@@ -1237,9 +1237,9 @@ function renderCrescita(){drawFatturato();drawMRR();drawClienti();renderClientTa
 function renderVendite(){renderFunnel();renderSemafori();
   /* 14/08/2026: lead 63→57, CR 7,9→8,8 (fonte: tab Venditori — Riepilogo) */
   /* 02/10/2026: Carlo fatturato 500→4.800, saldo Dal Bosco 4.300 del 1/10 (fonte: Lista Clienti, memoria Dal Bosco) */
-  renderSeller("seller-michele",{name:"Michele",role:"Venditore · cumulativo (non solo lug)",chiusi:18,fatt:53900,lead:420,show:"148 / 238",cr:4.3});
+  renderSeller("seller-michele",{name:"Michele",role:"Venditore · cumulativo (non solo lug)",chiusi:18,fatt:53900,lead:421,show:"150 / 237",cr:4.3});
   renderSeller("seller-carlo",{name:"Carlo",role:"Trasferito a CSM \u00b7 23/7 \u00b7 1 chiusura extra (Dal Bosco, 27/8, semestrale 4.800: acconto 500 + saldo 4.300 il 1/10)",chiusi:1,fatt:4800,lead:51,show:"15 / 24",cr:2,transition:true});
-  renderSeller("seller-alberto",{name:"Alberto",role:"Venditore \u00b7 dal 1/12/2026",chiusi:0,fatt:0,lead:0,show:"1 / 3",cr:0});
+  renderSeller("seller-alberto",{name:"Alberto",role:"Venditore \u00b7 dal 1/12/2026",chiusi:0,fatt:0,lead:0,show:"3 / 3",cr:0});
   drawVenditeTrend();}
 function renderRateView(){renderRate();renderRinnovi();}
 const RENDER={obiettivi:()=>{},cruscotto:()=>{},orizzonte:renderOrizzonte,direzione:renderDirezioneView,traiettoria:renderTraiettoria,crescita:renderCrescita,vendite:renderVendite,rate:renderRateView,previsionale:renderPrevisionale};
