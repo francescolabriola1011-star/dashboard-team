@@ -467,7 +467,7 @@
     <div class="ah">&#9670; Cosa decide i prossimi 90 giorni</div>
     <div class="alerts">
       <!-- ALERT-RINNOVI-START (scritto da motore/cockpit_orizzonte.py) --><div class="alert bad"><span class="adot"></span><span class="atx"><b>50% del ricorrente va al bivio nei prossimi 90 giorni:</b> &#8364;5.550 di MRR su &#8364;11.067 scade fra 6/1 e 3/3 (Chirico, Micheloni, Capuano, Drago, Leonardis, Pentassuglia, Corte). Al tasso di rinnovo attuale (79,2%) il rischio ponderato &#232; &#8364;1.156 al mese</span><span class="atag">Rinnovi</span></div><!-- ALERT-RINNOVI-END -->
-      <!-- ALERT-CASSA-START (scritto da motore/cockpit_statici.py) --><div class="alert warn"><span class="adot"></span><span class="atx"><b>Cassa:</b> in banca &#8364;7.902, spendibile &#8364;6.974 dopo le provvigioni dovute. Solo con le rate firmate il minimo a 13 settimane &#232; &#8364;3.475 (19 feb-25 feb); con lo scenario operativo (vendite a rate) il minimo &#232; &#8364;6.794</span><span class="atag">Cassa</span></div><!-- ALERT-CASSA-END -->
+      <!-- ALERT-CASSA-START (scritto da motore/cockpit_statici.py) --><div class="alert warn"><span class="adot"></span><span class="atx"><b>Cassa:</b> in banca &#8364;7.896, spendibile &#8364;6.489 dopo le provvigioni dovute. Solo con le rate firmate il minimo a 13 settimane &#232; &#8364;2.995 (19 feb-25 feb); con lo scenario operativo (vendite a rate) il minimo &#232; &#8364;6.314</span><span class="atag">Cassa</span></div><!-- ALERT-CASSA-END -->
       <!-- ALERT-CRUSCOTTO-START (scritto da motore/cockpit_cruscotto.py) --><div class="alert bad"><span class="adot"></span><span class="atx"><b>Target FASE 1:</b> mancano &#8364;4.576 di MRR a regime</span><span class="atag">Crescita</span></div><div class="alert warn"><span class="adot"></span><span class="atx"><b>3&#176; apt fatti fuori target:</b> 4 contro ~5,0 (Settimana 22 &#8594; 29 nov)</span><span class="atag">Settimana</span></div><div class="alert warn"><span class="adot"></span><span class="atx"><b>CPL medio clienti fuori target:</b> &#8364;27,55 contro &lt; &#8364;25 (Settimana 22 &#8594; 29 nov)</span><span class="atag">Settimana</span></div><div class="alert warn"><span class="adot"></span><span class="atx"><b>Apt fatti dai clienti fuori target:</b> 0 contro ~19,6 (Settimana 22 &#8594; 29 nov)</span><span class="atag">Settimana</span></div><!-- ALERT-CRUSCOTTO-END -->
       <div class="alert bad"><span class="adot"></span><span class="atx"><b>Obiettivo ancora lontano:</b> 14 clienti attivi su 114. Ne mancano 100, con avanzamento del 12,3%</span><span class="atag">Crescita</span></div>
       <div class="alert warn"><span class="adot"></span><span class="atx"><b>Collo del funnel al 3&#176; appuntamento:</b> solo il 58,9% dei 2&#176; apt arriva al 3&#176; (soglia 61%), e il 13,0% si chiude (soglia 25%)</span><span class="atag">Vendite</span></div>
@@ -673,8 +673,8 @@
     <div class="kpis">
       <div class="kpi"><span class="rail blue"></span><div class="lab">MRR nuovo &#183; nov</div><div class="val blue tnum">&#8364;2.700</div><div class="sub">competenza avvio delivery (regola del 5) &#183; partiti: Capuano (10/11, &#8364;900), Drago (23/11, &#8364;900), Pentassuglia (24/11, &#8364;900) &#183; restano firmati: Pesce, Ferrigno, Tocci, Bianchini, il loro MRR entra all&#8217;avvio</div></div>
       <div class="kpi" id="kpi-incassato-vendite"><span class="rail jade"></span><div class="lab">Incassato &#183; nov</div><div class="val tnum">&#8364;5.950</div><div class="sub">Fonte: Bilancio Buyer AME, tab Ricavi, mese contabile</div></div>
-      <div class="kpi"><span class="rail slate"></span><div class="lab">Chiusure &#183; nov</div><div class="val tnum">3</div><div class="sub">mese dell&#8217;incasso (regola del 5) &#183; fonte KPI Direzione Vendite</div></div>
-      <div class="kpi"><span class="rail jade"></span><div class="lab">Close rate demo</div><div class="val tnum">27%</div><div class="sub">4 chiusure su 15 demo &#183; target 20% &#183; sopra soglia</div></div>
+      <div class="kpi"><span class="rail slate"></span><div class="lab">Chiusure &#183; nov</div><div class="val tnum">4</div><div class="sub">mese dell&#8217;incasso (regola del 5) &#183; fonte KPI Direzione Vendite</div></div>
+      <div class="kpi"><span class="rail jade"></span><div class="lab">Close rate demo</div><div class="val tnum">25%</div><div class="sub">4 chiusure su 16 demo &#183; target 20% &#183; sopra soglia</div></div>
     </div>
     <div class="grid2">
       <div class="card">
@@ -758,7 +758,7 @@
 
   <!-- ============ PREVISIONALE 3M ============ -->
   <section class="view hidden" id="view-previsionale" role="tabpanel">
-    <div class="banner"><span class="bi">&#8250;</span><span><b>Previsionale, non consuntivo.</b> Proiezione del Previsionale 36M pessimistico del Trimestrale, la fonte unica del piano: i tre mesi dopo il mese contabile. Churn 45% a ogni rinnovo, rinnovo allo stesso prezzo con mesi di servizio regalati (semestrale 6+1, annuale 12+1), mix nuovi 50/30/20 e listino 3.000 / 4.800 / 9.600, rinnovi uguali, vita media 11,73 mesi. Le Consulenze sono una tantum sul 20% dei clienti nuovi, ticket medio €1.500, costo team 35% e non entrano nell'MRR. Le righe si riallineano col sync del cockpit; riquadri, grafici e piede le seguono da soli.</span></div>
+    <div class="banner"><span class="bi">&#8250;</span><span><b>Previsionale, non consuntivo.</b> Proiezione del Previsionale 36M pessimistico del Trimestrale, la fonte unica del piano: i tre mesi dopo il mese contabile. Churn 45% a ogni rinnovo, rinnovo allo stesso prezzo con mesi di servizio regalati (semestrale 6+1, annuale 12+1), mix nuovi 50/30/20 e listino 3.000 / 4.800 / 9.600, rinnovi uguali, vita media 11,53 mesi. Le Consulenze sono una tantum sul 20% dei clienti nuovi, ticket medio €1.500, costo team 35% e non entrano nell'MRR. Le righe si riallineano col sync del cockpit; riquadri, grafici e piede le seguono da soli.</span></div>
     <div class="kpis">
       <div class="kpi"><span class="rail blue"></span><div class="lab" id="prev-k-inc-lab">Incasso previsto &#183; Nov-Gen</div><div class="val blue tnum" id="prev-k-inc">&#8364;104,5k</div><div class="sub">cassa upfront 3 mesi</div></div>
       <div class="kpi"><span class="rail jade"></span><div class="lab" id="prev-k-net-lab">Netto previsto &#183; Nov-Gen</div><div class="val jade tnum" id="prev-k-net">&#8364;65,4k</div><div class="sub" id="prev-k-net-sub">margine medio ~63%</div></div>
@@ -881,7 +881,7 @@ function renderFunnel(){
   const host=clear("funnel");if(!host)return;
   /* Mese contabile: settembre. Fonte: Scorecard "Consuntivo mese" F21:K30.
      Aggiornato il 12/09/2026: 29 lead, 5 discovery, 3 demo e 1 chiusura. */
-  const stages=[{k:"Lead",v:96,c:"--blue"},{k:"Discovery",v:30,c:"--violet"},{k:"Demo",v:15,c:"--amber"},{k:"Chiusi",v:4,c:"--jade"}];
+  const stages=[{k:"Lead",v:96,c:"--blue"},{k:"Discovery",v:30,c:"--violet"},{k:"Demo",v:16,c:"--amber"},{k:"Chiusi",v:4,c:"--jade"}];
   /* 25/9/2026: allineati al Report Mensile Acquisizione, tab TOTALE riga Settembre
      (fonte canonica del consuntivo mese). Prima: 80/14/18/2, presi a mano dalla
      Bussola della Scorecard, che non era stata ricopiata dal Report. */
