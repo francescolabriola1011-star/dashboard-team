@@ -643,7 +643,7 @@
         <thead><tr><th>Cliente</th><th>Stato</th><th>Pack</th><th class="num">LTV incassato</th><th>Ultimo pag.</th><th>Cliente dal</th><th class="num">MRR</th></tr></thead>
         <tbody id="client-rows"></tbody>
       </table></div>
-      <div class="foot"><span>14 attivi &#183; 1 in pausa &#183; 3 firmati &#183; 5 churned</span><span class="tot">LTV incassato attivi+firmati <b>&#8364;54.450</b> &#183; MRR contrattualizzato <b>&#8364;13.600</b></span></div>
+      <div class="foot"><span>14 attivi &#183; 1 in pausa &#183; 4 firmati &#183; 5 churned</span><span class="tot">LTV incassato attivi+firmati <b>&#8364;56.850</b> &#183; MRR contrattualizzato <b>&#8364;14.400</b></span></div>
     </div>
     <!-- COMPETENZA vs CASSA settembre: fonte Scadenzario+Cashflow col J (Mese competenza) e Bilancio Buyer AME Totale!I25:J25, letti 29/09/2026 -->
     <div class="tablecard" style="margin-top:13px" id="competenza-cassa-set">
@@ -669,7 +669,7 @@
   <!-- ============ VENDITE ============ -->
   <section class="view hidden" id="view-vendite" role="tabpanel">
     <div class="kpis">
-      <div class="kpi"><span class="rail blue"></span><div class="lab">MRR nuovo &#183; nov</div><div class="val blue tnum">&#8364;2.700</div><div class="sub">competenza avvio delivery (regola del 5) &#183; partiti: Capuano (10/11, &#8364;900), Drago (23/11, &#8364;900), Pentassuglia (24/11, &#8364;900) &#183; restano firmati: Pesce, Ferrigno, Tocci, il loro MRR entra all&#8217;avvio</div></div>
+      <div class="kpi"><span class="rail blue"></span><div class="lab">MRR nuovo &#183; nov</div><div class="val blue tnum">&#8364;2.700</div><div class="sub">competenza avvio delivery (regola del 5) &#183; partiti: Capuano (10/11, &#8364;900), Drago (23/11, &#8364;900), Pentassuglia (24/11, &#8364;900) &#183; restano firmati: Pesce, Ferrigno, Tocci, Bianchini, il loro MRR entra all&#8217;avvio</div></div>
       <div class="kpi" id="kpi-incassato-vendite"><span class="rail jade"></span><div class="lab">Incassato &#183; nov</div><div class="val tnum">&#8364;3.550</div><div class="sub">Fonte: Bilancio Buyer AME, tab Ricavi, mese contabile</div></div>
       <div class="kpi"><span class="rail slate"></span><div class="lab">Chiusure &#183; nov</div><div class="val tnum">3</div><div class="sub">mese dell&#8217;incasso (regola del 5) &#183; fonte KPI Direzione Vendite</div></div>
       <div class="kpi"><span class="rail jade"></span><div class="lab">Close rate demo</div><div class="val tnum">20%</div><div class="sub">3 chiusure su 15 demo &#183; target 20% &#183; sopra soglia</div></div>
@@ -925,7 +925,7 @@ function renderSeller(id,d){
     </div>`;
 }
 function drawVenditeTrend(){
-  const data=[{m:"Apr",cash:800},{m:"Mag",cash:1700},{m:"Giu",cash:2800},{m:"Lug",cash:14100},{m:"Ago",cash:2140},{m:"Set",cash:26960},{m:"Ott",cash:13350},{m:"Nov",cash:3550}];
+  const data=[{m:"Apr",cash:800},{m:"Mag",cash:1700},{m:"Giu",cash:2800},{m:"Lug",cash:14100},{m:"Ago",cash:2140},{m:"Set",cash:26960},{m:"Ott",cash:13350},{m:"Nov",cash:5950}];
   const svg=clear("chart-vendite-trend");if(!svg)return;
   const W=940,H=210,L=48,R=16,T=38,B=28,w=W-L-R,h=H-T-B;
   const max=30000,ticks=[0,7500,15000,22500,30000];
@@ -1237,7 +1237,7 @@ function renderCrescita(){drawFatturato();drawMRR();drawClienti();renderClientTa
 function renderVendite(){renderFunnel();renderSemafori();
   /* 14/08/2026: lead 63→57, CR 7,9→8,8 (fonte: tab Venditori — Riepilogo) */
   /* 02/10/2026: Carlo fatturato 500→4.800, saldo Dal Bosco 4.300 del 1/10 (fonte: Lista Clienti, memoria Dal Bosco) */
-  renderSeller("seller-michele",{name:"Michele",role:"Venditore · cumulativo (non solo lug)",chiusi:18,fatt:53900,lead:422,show:"151 / 237",cr:4.3});
+  renderSeller("seller-michele",{name:"Michele",role:"Venditore · cumulativo (non solo lug)",chiusi:18,fatt:56300,lead:422,show:"151 / 237",cr:4.3});
   renderSeller("seller-carlo",{name:"Carlo",role:"Trasferito a CSM \u00b7 23/7 \u00b7 1 chiusura extra (Dal Bosco, 27/8, semestrale 4.800: acconto 500 + saldo 4.300 il 1/10)",chiusi:1,fatt:4800,lead:51,show:"15 / 24",cr:2,transition:true});
   renderSeller("seller-alberto",{name:"Alberto",role:"Venditore \u00b7 dal 1/12/2026",chiusi:0,fatt:0,lead:0,show:"3 / 3",cr:0});
   drawVenditeTrend();}
