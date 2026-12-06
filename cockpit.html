@@ -467,7 +467,7 @@
     <div class="ah">&#9670; Cosa decide i prossimi 90 giorni</div>
     <div class="alerts">
       <!-- ALERT-RINNOVI-START (scritto da motore/cockpit_orizzonte.py) --><div class="alert bad"><span class="adot"></span><span class="atx"><b>50% del ricorrente va al bivio nei prossimi 90 giorni:</b> &#8364;5.550 di MRR su &#8364;11.067 scade fra 6/1 e 3/3 (Chirico, Micheloni, Capuano, Drago, Leonardis, Pentassuglia, Corte). Al tasso di rinnovo attuale (33,3%) il rischio ponderato &#232; &#8364;1.156 al mese</span><span class="atag">Rinnovi</span></div><!-- ALERT-RINNOVI-END -->
-      <!-- ALERT-CASSA-START (scritto da motore/cockpit_statici.py) --><div class="alert warn"><span class="adot"></span><span class="atx"><b>Cassa:</b> in banca &#8364;6.466, spendibile &#8364;6.466 dopo le provvigioni dovute. Solo con le rate firmate il minimo a 13 settimane &#232; &#8364;2.995 (19 feb-25 feb); con lo scenario operativo (vendite a rate) il minimo &#232; &#8364;6.314</span><span class="atag">Cassa</span></div><!-- ALERT-CASSA-END -->
+      <!-- ALERT-CASSA-START (scritto da motore/cockpit_statici.py) --><div class="alert warn"><span class="adot"></span><span class="atx"><b>Cassa:</b> in banca &#8364;6.466, spendibile &#8364;6.466 dopo le provvigioni dovute. Solo con le rate firmate il minimo a 13 settimane &#232; &#8364;4.403 (19 feb-25 feb); con lo scenario operativo (vendite a rate) il minimo &#232; &#8364;7.721</span><span class="atag">Cassa</span></div><!-- ALERT-CASSA-END -->
       <!-- ALERT-CRUSCOTTO-START (scritto da motore/cockpit_cruscotto.py) --><div class="alert bad"><span class="adot"></span><span class="atx"><b>Target FASE 1:</b> mancano &#8364;4.576 di MRR a regime</span><span class="atag">Crescita</span></div><div class="alert warn"><span class="adot"></span><span class="atx"><b>Nuovo MRR / sett fuori target:</b> &#8364;0 contro ~&#8364;895 (Settimana 29 &#8594; 6 dic)</span><span class="atag">Settimana</span></div><div class="alert warn"><span class="adot"></span><span class="atx"><b>2&#176; apt fatti fuori target:</b> 7 contro ~7,8 (Settimana 29 &#8594; 6 dic)</span><span class="atag">Settimana</span></div><div class="alert warn"><span class="adot"></span><span class="atx"><b>Apt fatti dai clienti fuori target:</b> 1 contro ~19,6 (Settimana 29 &#8594; 6 dic)</span><span class="atag">Settimana</span></div><!-- ALERT-CRUSCOTTO-END -->
       <div class="alert bad"><span class="adot"></span><span class="atx"><b>Obiettivo ancora lontano:</b> 14 clienti attivi su 114. Ne mancano 100, con avanzamento del 12,3%</span><span class="atag">Crescita</span></div>
       <div class="alert warn"><span class="adot"></span><span class="atx"><b>Collo del funnel al 3&#176; appuntamento:</b> solo il 59,5% dei 2&#176; apt arriva al 3&#176; (soglia 61%), e il 13,0% si chiude (soglia 25%)</span><span class="atag">Vendite</span></div>
@@ -598,7 +598,7 @@
           <div class="statrow"><span class="sk">Top cliente &#183; Gianluca Capuano</span><span class="sv">8%</span><span class="st">dell&#8217;MRR attivo</span></div>
           <div class="statrow"><span class="sk">Top 3 clienti</span><span class="sv">24%</span><span></span></div>
           <div class="statrow"><span class="sk">Churn storico</span><span class="sv">5/24</span><span class="st">clienti persi da inizio</span></div>
-          <div class="statrow"><span class="sk">Tasso di rinnovo</span><span class="sv">79%</span><span class="chip good">19/24</span></div>
+          <div class="statrow"><span class="sk">Tasso di rinnovo</span><span class="sv">33%</span><span class="chip warn">19/24</span></div>
           <div class="statrow"><span class="sk">A rischio ora</span><span class="sv">6</span><span class="chip warn">2 rossi, 4 gialli</span></div>
         </div>
       </div>
@@ -819,8 +819,8 @@ function drawFatturato(){
     if(i===data.length-1)svg.appendChild(el("text",{x:x(i),y:y(p.v)-11,class:"plabel","text-anchor":"end",fill:css("--blue")},EUR(p.v)));});
 }
 function drawMRR(){
-  const months=["Lug","Ago","Set","Ott","Nov"];
-  const reale=[1500,2717,5834,8967,11067];
+  const months=["Lug","Ago","Set","Ott","Nov","Dic"];
+  const reale=[1500,2717,5834,8967,11067,11067];
   const svg=clear("chart-mrr");if(!svg)return;
   const W=460,H=220,L=44,R=20,T=16,B=30,w=W-L-R,h=H-T-B,max=15000,ticks=[0,3750,7500,11250,15000];
   const x=i=>L+w*i/(months.length-1),y=v=>T+h-h*v/max;
@@ -828,11 +828,11 @@ function drawMRR(){
   let dr="";reale.forEach((v,i)=>{if(v!=null)dr+=(dr?" L ":"M ")+x(i)+" "+y(v);});
   svg.appendChild(el("path",{d:dr,fill:"none",stroke:css("--jade"),"stroke-width":2.8,"stroke-linejoin":"round","stroke-linecap":"round"}));
   months.forEach((m,i)=>svg.appendChild(el("text",{x:x(i),y:H-10,class:"axl","text-anchor":"middle"},m)));
-  reale.forEach((v,i)=>{if(v!=null)svg.appendChild(el("circle",{cx:x(i),cy:y(v),r:i===4?4.5:3.5,fill:css("--jade"),class:"dot"}));});
-  svg.appendChild(el("text",{x:x(4),y:y(11067)-11,class:"plabel","text-anchor":"end",fill:css("--jade")},"\u20ac11.067"));
+  reale.forEach((v,i)=>{if(v!=null)svg.appendChild(el("circle",{cx:x(i),cy:y(v),r:i===5?4.5:3.5,fill:css("--jade"),class:"dot"}));});
+  svg.appendChild(el("text",{x:x(5),y:y(11067)-11,class:"plabel","text-anchor":"end",fill:css("--jade")},"\u20ac11.067"));
 }
 function drawClienti(){
-  const data=[{m:"Mag",v:2},{m:"Giu",v:2},{m:"Lug",v:5},{m:"Ago",v:6},{m:"Set",v:9},{m:"Ott",v:12},{m:"Nov",v:14}];
+  const data=[{m:"Mag",v:2},{m:"Giu",v:2},{m:"Lug",v:5},{m:"Ago",v:6},{m:"Set",v:9},{m:"Ott",v:12},{m:"Nov",v:14},{m:"Dic",v:14}];
   const svg=clear("chart-clienti");if(!svg)return;
   const W=940,H=190,L=40,R=16,T=16,B=28,w=W-L-R,h=H-T-B,max=18,ticks=[0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18];
   const y=v=>T+h-h*v/max,band=w/data.length,bw=Math.min(90,band*0.5);
@@ -902,8 +902,8 @@ function renderSemafori(){
   const rows=[
     {k:"CR lead \u2192 2\u00b0 apt",v:"35,7%",t:"soglia 18%",s:"good"},
     {k:"CR 2\u00b0 \u2192 3\u00b0 apt",v:"58,6%",t:"soglia 61%",s:"good"},
-    {k:"Show rate discovery",v:"64%",t:"soglia 60%",s:"good"},
-    {k:"Show rate demo",v:"68,3%",t:"soglia 70%",s:"good"},
+    {k:"Show rate discovery",v:"62,6%",t:"soglia 60%",s:"good"},
+    {k:"Show rate demo",v:"66,4%",t:"soglia 70%",s:"good"},
     {k:"Close rate discovery",v:"11,8%",t:"soglia 25%",s:"bad"},
     {k:"Close rate demo",v:"20,2%",t:"soglia 30%",s:"bad"},
   ];
@@ -1243,7 +1243,7 @@ function renderCrescita(){drawFatturato();drawMRR();drawClienti();renderClientTa
 function renderVendite(){renderFunnel();renderSemafori();
   /* 14/08/2026: lead 63→57, CR 7,9→8,8 (fonte: tab Venditori — Riepilogo) */
   /* 02/10/2026: Carlo fatturato 500→4.800, saldo Dal Bosco 4.300 del 1/10 (fonte: Lista Clienti, memoria Dal Bosco) */
-  renderSeller("seller-michele",{name:"Michele",role:"Venditore · cumulativo (non solo lug)",chiusi:19,fatt:56300,lead:423,show:"151 / 237",cr:4.5});
+  renderSeller("seller-michele",{name:"Michele",role:"Venditore · cumulativo (non solo lug)",chiusi:19,fatt:56300,lead:423,show:"151 / 243",cr:4.5});
   renderSeller("seller-carlo",{name:"Carlo",role:"Trasferito a CSM \u00b7 23/7 \u00b7 1 chiusura extra (Dal Bosco, 27/8, semestrale 4.800: acconto 500 + saldo 4.300 il 1/10)",chiusi:1,fatt:4800,lead:51,show:"15 / 24",cr:2,transition:true});
   renderSeller("seller-alberto",{name:"Alberto",role:"Venditore \u00b7 dal 1/12/2026",chiusi:0,fatt:0,lead:0,show:"3 / 3",cr:0});
   drawVenditeTrend();}
