@@ -427,8 +427,8 @@
   <!-- ============ CRUSCOTTO (foglio CRUSCOTTO Settimanale) ============ -->
   <section class="view" id="view-cruscotto" role="tabpanel">
     <!-- CRUSCOTTO-START (scritto da motore/cockpit_cruscotto.py --commit, non modificare a mano) -->
-    <div class="banner"><span class="bi">&#8250;</span><span><b>CRUSCOTTO &#8364;18k &#183; FASE 1 entro 31/12/2026.</b> Fonte: foglio <a href="https://docs.google.com/spreadsheets/d/1LfyJpI2BMwNclpArjhK097_DcNc7gj8ISbVvDMyO5Wk/edit" target="_blank" rel="noopener">CRUSCOTTO Settimanale</a>, tab CRUSCOTTO18K &#183; dati del foglio al 08/12/2026<br>Routine: si aggiorna da solo ogni giorno alle 07:00 (job cassa-settimanale: prima kpi_settimana riscrive i KPI nel foglio, poi questo blocco) &#183; ultimo giro 08/12 06:16</span></div>
-    <div class="kpis"><div class="kpi"><span class="rail jade"></span><div class="lab">MRR attivo oggi</div><div class="val jade tnum">&#8364;11.067</div><div class="bar"><i style="width:61.5%"></i></div><div class="sub">61% del target FASE 1 di &#8364;18.000</div></div><div class="kpi"><span class="rail blue"></span><div class="lab">MRR a regime &#183; attivi + firmati</div><div class="val blue tnum">&#8364;14.400</div><div class="bar"><i style="width:80.0%"></i></div><div class="sub">80% del target FASE 1</div></div><div class="kpi"><span class="rail amber"></span><div class="lab">Mancano al target FASE 1</div><div class="val amber tnum">&#8364;3.600</div><div class="sub">target FASE 1 meno MRR a regime</div></div><div class="kpi"><span class="rail violet"></span><div class="lab">Obiettivo del mese</div><div class="val  tnum">&#8364;22.406</div><div class="sub">4,4 chiusure &#183; 121,2 lead &#183; 57,3 discovery e 34,4 demo da fissare</div></div></div>
+    <div class="banner"><span class="bi">&#8250;</span><span><b>CRUSCOTTO &#8364;18k &#183; FASE 1 entro 31/12/2026.</b> Fonte: foglio <a href="https://docs.google.com/spreadsheets/d/1LfyJpI2BMwNclpArjhK097_DcNc7gj8ISbVvDMyO5Wk/edit" target="_blank" rel="noopener">CRUSCOTTO Settimanale</a>, tab CRUSCOTTO18K &#183; dati del foglio al 08/12/2026<br>Routine: si aggiorna da solo ogni giorno alle 07:00 (job cassa-settimanale: prima kpi_settimana riscrive i KPI nel foglio, poi questo blocco) &#183; ultimo giro 08/12 06:52</span></div>
+    <div class="kpis"><div class="kpi"><span class="rail jade"></span><div class="lab">MRR attivo oggi</div><div class="val jade tnum">&#8364;11.067</div><div class="bar"><i style="width:61.5%"></i></div><div class="sub">solo attivo &#183; il target FASE 1 di &#8364;18.000 si misura su attivi + firmati</div></div><div class="kpi"><span class="rail blue"></span><div class="lab">MRR attivo + firmato</div><div class="val blue tnum">&#8364;14.400</div><div class="bar"><i style="width:80.0%"></i></div><div class="sub">80% del target FASE 1</div></div><div class="kpi"><span class="rail amber"></span><div class="lab">Mancano al target FASE 1</div><div class="val amber tnum">&#8364;3.600</div><div class="sub">target FASE 1 meno MRR a regime</div></div><div class="kpi"><span class="rail violet"></span><div class="lab">Obiettivo del mese</div><div class="val  tnum">&#8364;22.406</div><div class="sub">4,4 chiusure &#183; 121,2 lead &#183; 57,3 discovery e 34,4 demo da fissare</div></div></div>
     <div class="grid2">
       <div class="card">
         <div class="chead"><div><h3>Mese in corso</h3><div class="csub">ads e lead: Dicembre 2026 (dal 06/12 al 05/01)</div></div></div>
@@ -900,9 +900,9 @@ function renderFunnel(){
 function renderSemafori(){
   const host=clear("semafori");if(!host)return;
   const rows=[
-    {k:"CR lead \u2192 2\u00b0 apt",v:"35,7%",t:"soglia 18%",s:"good"},
-    {k:"CR 2\u00b0 \u2192 3\u00b0 apt",v:"58,1%",t:"soglia 61%",s:"good"},
-    {k:"Show rate discovery",v:"63,5%",t:"soglia 60%",s:"good"},
+    {k:"CR lead \u2192 2\u00b0 apt",v:"35,6%",t:"soglia 18%",s:"good"},
+    {k:"CR 2\u00b0 \u2192 3\u00b0 apt",v:"57,8%",t:"soglia 61%",s:"good"},
+    {k:"Show rate discovery",v:"63,8%",t:"soglia 60%",s:"good"},
     {k:"Show rate demo",v:"66,2%",t:"soglia 70%",s:"good"},
     {k:"Close rate discovery",v:"11,6%",t:"soglia 25%",s:"bad"},
     {k:"Close rate demo",v:"20%",t:"soglia 30%",s:"bad"},
@@ -1243,7 +1243,7 @@ function renderCrescita(){drawFatturato();drawMRR();drawClienti();renderClientTa
 function renderVendite(){renderFunnel();renderSemafori();
   /* 14/08/2026: lead 63→57, CR 7,9→8,8 (fonte: tab Venditori — Riepilogo) */
   /* 02/10/2026: Carlo fatturato 500→4.800, saldo Dal Bosco 4.300 del 1/10 (fonte: Lista Clienti, memoria Dal Bosco) */
-  renderSeller("seller-michele",{name:"Michele",role:"Venditore · cumulativo (non solo lug)",chiusi:19,fatt:56300,lead:431,show:"154 / 244",cr:4.4});
+  renderSeller("seller-michele",{name:"Michele",role:"Venditore · cumulativo (non solo lug)",chiusi:19,fatt:56300,lead:435,show:"155 / 244",cr:4.4});
   renderSeller("seller-carlo",{name:"Carlo",role:"Trasferito a CSM \u00b7 23/7 \u00b7 1 chiusura extra (Dal Bosco, 27/8, semestrale 4.800: acconto 500 + saldo 4.300 il 1/10)",chiusi:1,fatt:4800,lead:51,show:"15 / 24",cr:2,transition:true});
   renderSeller("seller-alberto",{name:"Alberto",role:"Venditore \u00b7 dal 1/12/2026",chiusi:0,fatt:0,lead:0,show:"3 / 3",cr:0});
   drawVenditeTrend();}
