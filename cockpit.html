@@ -645,7 +645,7 @@
         <thead><tr><th>Cliente</th><th>Stato</th><th>Pack</th><th class="num">LTV incassato</th><th>Ultimo pag.</th><th>Cliente dal</th><th class="num">MRR</th></tr></thead>
         <tbody id="client-rows"></tbody>
       </table></div>
-      <div class="foot"><span>14 attivi &#183; 1 in pausa &#183; 4 firmati &#183; 5 churned</span><span class="tot">LTV incassato attivi+firmati <b>&#8364;56.350</b> &#183; MRR contrattualizzato <b>&#8364;14.400</b></span></div>
+      <div class="foot"><span>14 attivi &#183; 1 in pausa &#183; 4 firmati &#183; 5 churned</span><span class="tot">LTV incassato attivi+firmati <b>&#8364;58.150</b> &#183; MRR contrattualizzato <b>&#8364;14.400</b></span></div>
     </div>
     <!-- COMPETENZA vs CASSA settembre: fonte Scadenzario+Cashflow col J (Mese competenza) e Bilancio Buyer AME Totale!I25:J25, letti 29/09/2026 -->
     <div class="tablecard" style="margin-top:13px" id="competenza-cassa-set">
@@ -860,7 +860,7 @@ const clients=[
   {n:"Cosimo Chirico",s:"Attivo",p:"B",ltv:2200,last:"31/10/2026",since:"06/10/2026",mrr:733},
   {n:"Marco Pellegatta",s:"Attivo",p:"B",ltv:4800,last:"02/10/2026",since:"12/10/2026",mrr:800},
   {n:"Elisa Mecarelli",s:"Attivo",p:"B",ltv:4800,last:"20/10/2026",since:"27/10/2026",mrr:800},
-  {n:"Gianluca Capuano",s:"Attivo",p:"B",ltv:900,last:"29/10/2026",since:"10/11/2026",mrr:900},
+  {n:"Gianluca Capuano",s:"Attivo",p:"B",ltv:2700,last:"09/12/2026",since:"10/11/2026",mrr:900},
   {n:"Giulio Drago",s:"Attivo",p:"B",ltv:2700,last:"02/11/2026",since:"23/11/2026",mrr:900},
   {n:"Marco Pesce",s:"Firmato",p:"B",ltv:0,last:"05/11/2026",since:"05/11/2026",mrr:733,note:"all'avvio"},
   {n:"Riccardo Pentassuglia",s:"Attivo",p:"B",ltv:1350,last:"12/11/2026",since:"24/11/2026",mrr:900},
@@ -928,7 +928,7 @@ function renderSeller(id,d){
     </div>`;
 }
 function drawVenditeTrend(){
-  const data=[{m:"Apr",cash:800},{m:"Mag",cash:1700},{m:"Giu",cash:2800},{m:"Lug",cash:14100},{m:"Ago",cash:2140},{m:"Set",cash:26960},{m:"Ott",cash:13350},{m:"Nov",cash:5950},{m:"Dic",cash:0}];
+  const data=[{m:"Apr",cash:800},{m:"Mag",cash:1700},{m:"Giu",cash:2800},{m:"Lug",cash:14100},{m:"Ago",cash:2140},{m:"Set",cash:26960},{m:"Ott",cash:13350},{m:"Nov",cash:5950},{m:"Dic",cash:1800}];
   const svg=clear("chart-vendite-trend");if(!svg)return;
   const W=940,H=210,L=48,R=16,T=38,B=28,w=W-L-R,h=H-T-B;
   const max=30000,ticks=[0,7500,15000,22500,30000];
