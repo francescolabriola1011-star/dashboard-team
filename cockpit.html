@@ -646,7 +646,7 @@
         <thead><tr><th>Cliente</th><th>Stato</th><th>Pack</th><th class="num">LTV incassato</th><th>Ultimo pag.</th><th>Cliente dal</th><th class="num">MRR</th></tr></thead>
         <tbody id="client-rows"></tbody>
       </table></div>
-      <div class="foot"><span>14 attivi &#183; 1 in pausa &#183; 4 firmati &#183; 5 churned</span><span class="tot">LTV incassato attivi+firmati <b>&#8364;58.150</b> &#183; MRR contrattualizzato <b>&#8364;14.400</b></span></div>
+      <div class="foot"><span>14 attivi &#183; 2 in pausa &#183; 3 firmati &#183; 5 churned</span><span class="tot">LTV incassato attivi+firmati <b>&#8364;58.150</b> &#183; MRR contrattualizzato <b>&#8364;13.667</b></span></div>
     </div>
     <!-- COMPETENZA vs CASSA settembre: fonte Scadenzario+Cashflow col J (Mese competenza) e Bilancio Buyer AME Totale!I25:J25, letti 29/09/2026 -->
     <div class="tablecard" style="margin-top:13px" id="competenza-cassa-set">
@@ -672,7 +672,7 @@
   <!-- ============ VENDITE ============ -->
   <section class="view hidden" id="view-vendite" role="tabpanel">
     <div class="kpis">
-      <div class="kpi"><span class="rail blue"></span><div class="lab">MRR nuovo &#183; dic</div><div class="val blue tnum">&#8364;0</div><div class="sub">competenza avvio delivery (regola del 5) &#183; partiti: nessuno &#183; restano firmati: Pesce, Ferrigno, Tocci, Bianchini, il loro MRR entra all&#8217;avvio</div></div>
+      <div class="kpi"><span class="rail blue"></span><div class="lab">MRR nuovo &#183; dic</div><div class="val blue tnum">&#8364;0</div><div class="sub">competenza avvio delivery (regola del 5) &#183; partiti: nessuno &#183; restano firmati: Ferrigno, Tocci, Bianchini, il loro MRR entra all&#8217;avvio</div></div>
       <div class="kpi" id="kpi-incassato-vendite"><span class="rail jade"></span><div class="lab">Incassato &#183; dic</div><div class="val tnum">&#8364;1.800</div><div class="sub">Fonte: Bilancio Buyer AME, tab Ricavi, mese contabile</div></div>
       <div class="kpi"><span class="rail slate"></span><div class="lab">Chiusure &#183; dic</div><div class="val tnum">0</div><div class="sub">mese dell&#8217;incasso (regola del 5) &#183; fonte KPI Direzione Vendite</div></div>
       <div class="kpi"><span class="rail amber"></span><div class="lab">Close rate demo</div><div class="val tnum">0%</div><div class="sub">0 chiusure su 1 demo &#183; target 20% &#183; sotto soglia</div></div>
@@ -863,7 +863,7 @@ const clients=[
   {n:"Elisa Mecarelli",s:"Attivo",p:"B",ltv:4800,last:"20/10/2026",since:"27/10/2026",mrr:800},
   {n:"Gianluca Capuano",s:"Attivo",p:"B",ltv:2700,last:"09/12/2026",since:"10/11/2026",mrr:900},
   {n:"Giulio Drago",s:"Attivo",p:"B",ltv:2700,last:"02/11/2026",since:"23/11/2026",mrr:900},
-  {n:"Marco Pesce",s:"Firmato",p:"B",ltv:0,last:"05/11/2026",since:"05/11/2026",mrr:733,note:"all'avvio"},
+  {n:"Marco Pesce",s:"In pausa",p:"B",ltv:500,last:"05/11/2026",since:"05/11/2026",mrr:0},
   {n:"Riccardo Pentassuglia",s:"Attivo",p:"B",ltv:1350,last:"12/11/2026",since:"24/11/2026",mrr:900},
   {n:"Antonio Ferrigno",s:"Firmato",p:"B",ltv:500,last:"24/11/2026",since:"24/11/2026",mrr:900,note:"all'avvio"},
   {n:"Filippo Tocci",s:"Firmato",p:"B",ltv:500,last:"25/11/2026",since:"25/11/2026",mrr:900,note:"all'avvio"},
