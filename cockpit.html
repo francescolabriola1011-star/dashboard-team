@@ -901,12 +901,12 @@ function renderFunnel(){
 function renderSemafori(){
   const host=clear("semafori");if(!host)return;
   const rows=[
-    {k:"CR lead \u2192 2\u00b0 apt",v:"35,4%",t:"soglia 18%",s:"good"},
-    {k:"CR 2\u00b0 \u2192 3\u00b0 apt",v:"57,8%",t:"soglia 61%",s:"good"},
-    {k:"Show rate discovery",v:"63,6%",t:"soglia 60%",s:"good"},
-    {k:"Show rate demo",v:"66,2%",t:"soglia 70%",s:"good"},
+    {k:"CR lead \u2192 2\u00b0 apt",v:"35,2%",t:"soglia 18%",s:"good"},
+    {k:"CR 2\u00b0 \u2192 3\u00b0 apt",v:"57,6%",t:"soglia 61%",s:"good"},
+    {k:"Show rate discovery",v:"63,2%",t:"soglia 60%",s:"good"},
+    {k:"Show rate demo",v:"65,6%",t:"soglia 70%",s:"good"},
     {k:"Close rate discovery",v:"11,6%",t:"soglia 25%",s:"bad"},
-    {k:"Close rate demo",v:"20%",t:"soglia 30%",s:"bad"},
+    {k:"Close rate demo",v:"20,2%",t:"soglia 30%",s:"bad"},
   ];
   const lab={good:"OK",warn:"Attenzione",bad:"Sotto"};
   rows.forEach(r=>{const d=document.createElement("div");d.className="statrow";
@@ -1240,7 +1240,7 @@ function renderCrescita(){drawFatturato();drawMRR();drawClienti();renderClientTa
 function renderVendite(){renderFunnel();renderSemafori();
   /* 14/08/2026: lead 63→57, CR 7,9→8,8 (fonte: tab Venditori — Riepilogo) */
   /* 02/10/2026: Carlo fatturato 500→4.800, saldo Dal Bosco 4.300 del 1/10 (fonte: Lista Clienti, memoria Dal Bosco) */
-  renderSeller("seller-michele",{name:"Michele",role:"Venditore · cumulativo (non solo lug)",chiusi:19,fatt:58100,lead:438,show:"155 / 245",cr:4.3});
+  renderSeller("seller-michele",{name:"Michele",role:"Venditore · cumulativo (non solo lug)",chiusi:19,fatt:58100,lead:438,show:"154 / 245",cr:4.3});
   renderSeller("seller-carlo",{name:"Carlo",role:"Trasferito a CSM \u00b7 23/7 \u00b7 1 chiusura extra (Dal Bosco, 27/8, semestrale 4.800: acconto 500 + saldo 4.300 il 1/10)",chiusi:1,fatt:4800,lead:51,show:"15 / 24",cr:2,transition:true});
   renderSeller("seller-alberto",{name:"Alberto",role:"Venditore \u00b7 dal 1/12/2026",chiusi:0,fatt:0,lead:0,show:"3 / 3",cr:0});
   drawVenditeTrend();}
