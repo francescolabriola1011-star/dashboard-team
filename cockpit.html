@@ -465,7 +465,7 @@
       <!-- ALERT-CASSA-START (scritto da motore/cockpit_statici.py) --><div class="alert warn"><span class="adot"></span><span class="atx"><b>Cassa:</b> in banca &#8364;9.129, spendibile &#8364;8.499 dopo le provvigioni dovute. Solo con le rate firmate il minimo a 13 settimane &#232; &#8364;3.441 (19 feb-25 feb); con lo scenario operativo (vendite a rate) il minimo &#232; &#8364;8.314</span><span class="atag">Cassa</span></div><!-- ALERT-CASSA-END -->
       <!-- ALERT-CRUSCOTTO-START (scritto da motore/cockpit_cruscotto.py) --><div class="alert bad"><span class="adot"></span><span class="atx"><b>Target FASE 1:</b> mancano &#8364;4.333 di MRR a regime</span><span class="atag">Crescita</span></div><div class="alert warn"><span class="adot"></span><span class="atx"><b>Nuovo MRR / sett fuori target:</b> &#8364;0 contro ~&#8364;1.016 (Settimana 29 &#8594; 6 dic)</span><span class="atag">Settimana</span></div><div class="alert warn"><span class="adot"></span><span class="atx"><b>2&#176; apt fatti fuori target:</b> 7 contro ~8,8 (Settimana 29 &#8594; 6 dic)</span><span class="atag">Settimana</span></div><div class="alert warn"><span class="adot"></span><span class="atx"><b>Chiusure fuori target:</b> 1 contro ~1,13 (Settimana 29 &#8594; 6 dic)</span><span class="atag">Settimana</span></div><div class="alert warn"><span class="adot"></span><span class="atx"><b>Apt fatti dai clienti fuori target:</b> 1 contro ~19,6 (Settimana 29 &#8594; 6 dic)</span><span class="atag">Settimana</span></div><!-- ALERT-CRUSCOTTO-END -->
       <div class="alert bad"><span class="adot"></span><span class="atx"><b>Obiettivo ancora lontano:</b> 15 clienti attivi su 91. Ne mancano 76, con avanzamento del 16,5%</span><span class="atag">Crescita</span></div>
-      <div class="alert warn"><span class="adot"></span><span class="atx"><b>Collo del funnel al 3&#176; appuntamento:</b> solo il 60,1% dei 2&#176; apt arriva al 3&#176; (soglia 61%), e il 12,8% si chiude (soglia 25%)</span><span class="atag">Vendite</span></div>
+      <div class="alert warn"><span class="adot"></span><span class="atx"><b>Collo del funnel al 3&#176; appuntamento:</b> solo il 59,2% dei 2&#176; apt arriva al 3&#176; (soglia 61%), e il 12,6% si chiude (soglia 25%)</span><span class="atag">Vendite</span></div>
       <div class="alert warn"><span class="adot"></span><span class="atx"><b>Garanzia da onorare:</b> apt investitori +100k a 9/32. &#200; la garanzia scritta nel contratto su cui si gioca ogni rinnovo</span><span class="atag">Delivery</span></div>
     </div>
   </div>
@@ -564,7 +564,7 @@
       <div class="kpi"><span class="rail jade"></span><div class="lab">MRR attivo</div><div class="val jade tnum">&#8364;11.867</div><div class="sub">15 clienti che pagano ora</div></div>
       <!-- STORICO-CONTR-START --><div class="kpi"><span class="rail blue"></span><div class="lab">MRR contrattualizzato</div><div class="val blue tnum">&#8364;13.667</div><div class="sub">MRR attivo + 3 clienti firmati, non ancora in delivery</div></div><!-- STORICO-CONTR-END -->
       <div class="kpi" id="kpi-incassato-cash"><span class="rail amber"></span><div class="lab">Incassato cash dicembre</div><div class="val tnum">&#8364;3.150</div><div class="sub">per cassa &#183; regola del 5 &#183; fonte Bilancio</div></div>
-      <div class="kpi" id="kpi-investito-ads"><span class="rail amber"></span><div class="lab">Investito ads dicembre</div><div class="val tnum">&#8364;473</div><div class="sub">dal 06/12 al 05/01 &#183; regola del 5 &#183; Meta, hiring escluso</div></div>
+      <div class="kpi" id="kpi-investito-ads"><span class="rail amber"></span><div class="lab">Investito ads dicembre</div><div class="val tnum">&#8364;516</div><div class="sub">dal 06/12 al 05/01 &#183; regola del 5 &#183; Meta, hiring escluso</div></div>
       <!-- STORICO-VERSO-START --><div class="kpi"><span class="rail jade"></span><div class="lab">Verso 91 clienti</div><div class="val tnum">15,4%</div><div class="bar"><i style="width:15.4%"></i></div></div><!-- STORICO-VERSO-END -->
     </div>
     <div style="font-size:11px;letter-spacing:.09em;text-transform:uppercase;color:var(--faint);font-weight:700;margin:22px 2px 11px">Essenziali CEO</div>
@@ -877,7 +877,7 @@ function renderFunnel(){
   const host=clear("funnel");if(!host)return;
   /* Mese contabile: settembre. Fonte: Scorecard "Consuntivo mese" F21:K30.
      Aggiornato il 12/09/2026: 29 lead, 5 discovery, 3 demo e 1 chiusura. */
-  const stages=[{k:"Lead",v:22,c:"--blue"},{k:"Discovery",v:3,c:"--violet"},{k:"Demo",v:3,c:"--amber"},{k:"Chiusi",v:0,c:"--jade"}];
+  const stages=[{k:"Lead",v:23,c:"--blue"},{k:"Discovery",v:6,c:"--violet"},{k:"Demo",v:3,c:"--amber"},{k:"Chiusi",v:0,c:"--jade"}];
   /* 25/9/2026: allineati al Report Mensile Acquisizione, tab TOTALE riga Settembre
      (fonte canonica del consuntivo mese). Prima: 80/14/18/2, presi a mano dalla
      Bussola della Scorecard, che non era stata ricopiata dal Report. */
@@ -942,7 +942,7 @@ function drawVenditeTrend(){
 
 /* ---------- RATE & RINNOVI ---------- */
 const rate=[
-  /* Scritto da motore/cockpit_statici.py il 11/12/2026 dallo Scadenzario (righe Da incassare). Non modificare a mano. */
+  /* Scritto da motore/cockpit_statici.py il 12/12/2026 dallo Scadenzario (righe Da incassare). Non modificare a mano. */
   {n:"Giovanni Caruso",desc:"Rata 2/2 annuale (€ 9.600 tot)",v:4800,due:"25/12/2026"},
   {n:"Flavio Bosia",desc:"Rinnovo semestrale CF 4.200 (6+1): rata 1/4",v:1050,due:"30/12/2026"},
   {n:"Filippo Tocci",desc:"Trimestrale CF (2.700): pagamento 2 di 2",v:2200,due:"04/01/2027"},
