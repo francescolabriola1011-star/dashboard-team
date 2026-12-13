@@ -5,12 +5,12 @@
   :root{
     --bg:#F4F6F9; --surface:#FFFFFF; --surface-2:#FaFbFD; --border:#E4E8EF; --border-strong:#D3D9E3;
     --ink:#0F1523; --muted:#59636F; --faint:#8A93A2;
-    --jade:#0F9D74; --jade-soft:rgba(15,157,116,.11);
-    --blue:#2D6BE0; --blue-soft:rgba(45,107,224,.11);
-    --amber:#C77F00; --amber-soft:rgba(199,127,0,.12);
-    --red:#E5484D; --red-soft:rgba(229,72,77,.11);
-    --violet:#7C5CE0; --grid:#EAEDF2;
-    --good:#0F9D74; --warn:#C77F00; --bad:#E5484D;
+    --jade:#1A3A80; --jade-soft:rgba(26,58,128,.11);
+    --blue:#2A4A8A; --blue-soft:rgba(42,74,138,.11);
+    --amber:#A67C1A; --amber-soft:rgba(166,124,26,.12);
+    --red:#C9A000; --red-soft:rgba(201,160,0,.13);
+    --violet:#0B1A3A; --grid:#EAEDF2;
+    --good:#1A3A80; --warn:#A67C1A; --bad:#C9A000;
     --shadow:0 1px 2px rgba(16,23,37,.04),0 6px 20px rgba(16,23,37,.05);
     --shadow-lg:0 2px 4px rgba(16,23,37,.05),0 14px 40px rgba(16,23,37,.09);
     --radius:16px; --radius-sm:11px;
@@ -21,12 +21,12 @@
     :root{
       --bg:#0B0E13; --surface:#151A22; --surface-2:#1A202A; --border:#28303C; --border-strong:#333C4A;
       --ink:#EAEEF4; --muted:#9BA5B4; --faint:#69727F;
-      --jade:#2ED4A2; --jade-soft:rgba(46,212,162,.13);
-      --blue:#5B8DEF; --blue-soft:rgba(91,141,239,.14);
-      --amber:#E3AC46; --amber-soft:rgba(227,172,70,.14);
-      --red:#F0676B; --red-soft:rgba(240,103,107,.13);
-      --violet:#9E86F0; --grid:#232B36;
-      --good:#2ED4A2; --warn:#E3AC46; --bad:#F0676B;
+      --jade:#9EC1FF; --jade-soft:rgba(158,193,255,.13);
+      --blue:#6EA8FF; --blue-soft:rgba(110,168,255,.14);
+      --amber:#D4A537; --amber-soft:rgba(212,165,55,.14);
+      --red:#FFD21F; --red-soft:rgba(255,210,31,.13);
+      --violet:#E6EDFA; --grid:#232B36;
+      --good:#9EC1FF; --warn:#D4A537; --bad:#FFD21F;
       --shadow:0 1px 2px rgba(0,0,0,.3),0 8px 24px rgba(0,0,0,.32);
       --shadow-lg:0 2px 6px rgba(0,0,0,.4),0 18px 48px rgba(0,0,0,.44);
     }
@@ -34,18 +34,18 @@
   :root[data-theme="light"]{
     --bg:#F4F6F9; --surface:#FFFFFF; --surface-2:#FaFbFD; --border:#E4E8EF; --border-strong:#D3D9E3;
     --ink:#0F1523; --muted:#59636F; --faint:#8A93A2;
-    --jade:#0F9D74; --jade-soft:rgba(15,157,116,.11); --blue:#2D6BE0; --blue-soft:rgba(45,107,224,.11);
-    --amber:#C77F00; --amber-soft:rgba(199,127,0,.12); --red:#E5484D; --red-soft:rgba(229,72,77,.11);
-    --violet:#7C5CE0; --grid:#EAEDF2; --good:#0F9D74; --warn:#C77F00; --bad:#E5484D;
+    --jade:#1A3A80; --jade-soft:rgba(26,58,128,.11); --blue:#2A4A8A; --blue-soft:rgba(42,74,138,.11);
+    --amber:#A67C1A; --amber-soft:rgba(166,124,26,.12); --red:#C9A000; --red-soft:rgba(201,160,0,.13);
+    --violet:#0B1A3A; --grid:#EAEDF2; --good:#1A3A80; --warn:#A67C1A; --bad:#C9A000;
     --shadow:0 1px 2px rgba(16,23,37,.04),0 6px 20px rgba(16,23,37,.05);
     --shadow-lg:0 2px 4px rgba(16,23,37,.05),0 14px 40px rgba(16,23,37,.09);
   }
   :root[data-theme="dark"]{
     --bg:#0B0E13; --surface:#151A22; --surface-2:#1A202A; --border:#28303C; --border-strong:#333C4A;
     --ink:#EAEEF4; --muted:#9BA5B4; --faint:#69727F;
-    --jade:#2ED4A2; --jade-soft:rgba(46,212,162,.13); --blue:#5B8DEF; --blue-soft:rgba(91,141,239,.14);
-    --amber:#E3AC46; --amber-soft:rgba(227,172,70,.14); --red:#F0676B; --red-soft:rgba(240,103,107,.13);
-    --violet:#9E86F0; --grid:#232B36; --good:#2ED4A2; --warn:#E3AC46; --bad:#F0676B;
+    --jade:#9EC1FF; --jade-soft:rgba(158,193,255,.13); --blue:#6EA8FF; --blue-soft:rgba(110,168,255,.14);
+    --amber:#D4A537; --amber-soft:rgba(212,165,55,.14); --red:#FFD21F; --red-soft:rgba(255,210,31,.13);
+    --violet:#E6EDFA; --grid:#232B36; --good:#9EC1FF; --warn:#D4A537; --bad:#FFD21F;
     --shadow:0 1px 2px rgba(0,0,0,.3),0 8px 24px rgba(0,0,0,.32);
     --shadow-lg:0 2px 6px rgba(0,0,0,.4),0 18px 48px rgba(0,0,0,.44);
   }
@@ -411,7 +411,7 @@
     <button role="tab" aria-selected="false" data-view="obiettivi">Obiettivi</button>
     <button role="tab" aria-selected="false" data-view="scala">Crescita verso l&#8217;obiettivo</button>
     <button role="tab" aria-selected="false" data-view="vendite">Vendite</button>
-    <button role="tab" aria-selected="false" data-view="clienti">Clienti e cassa <span class="cnt" id="cnt-mrr">&#8364;8,9k MRR</span></button>
+    <button role="tab" aria-selected="false" data-view="clienti">Clienti e cassa <span class="cnt" id="cnt-mrr">&#8364;11,9k MRR attivo</span></button>
   </nav>
 
   <!-- ============ OBIETTIVI (dashboard-obiettivi.html, rigenerata da genera_dashboard_obiettivi.py) ============ -->
@@ -423,8 +423,8 @@
   :root{
     --bg:#0b0f14; --card:#141b24; --card2:#1a2330; --line:#252e3a;
     --txt:#e9eef4; --muted:#8a97a6; --faint:#5b6674;
-    --accent:#4c8dff; --accent2:#7c5cff;
-    --green:#3fb950; --amber:#d29922; --red:#f0533f; --track:#1e2632;
+    --accent:#FFD21F; --accent2:#E6EDFA; --gold:#D4A537;
+    --green:#9EC1FF; --amber:#D4A537; --red:#FFD21F; --track:#1e2632;
   }
   @media (prefers-color-scheme: light){
     :root{--bg:#f4f6f9;--card:#fff;--card2:#f2f5f9;--line:#dde3ea;--txt:#131a22;--muted:#5c6773;--faint:#9aa5b1;--track:#e9edf2;}
@@ -637,20 +637,20 @@ const MRR_CONTR = 13667;
 const MRR_OBJ = 17484;
 const FASE1_MRR = 18000;
 const TARGET_MARKETING_2027 = {&quot;lead&quot;: 2475, &quot;spesa&quot;: 61875, &quot;cpl&quot;: 25.94};
-const OBJ = {&quot;impression&quot;: 157800, &quot;reach&quot;: 40700, &quot;lead&quot;: 100, &quot;apt2&quot;: 41, &quot;apt3&quot;: 26, &quot;chiusure&quot;: 5.0, &quot;fatturato&quot;: 32000, &quot;spesa&quot;: 2400};
-const OBJ_NOTE = {&quot;chiusure&quot;: &quot;Previsionale 36M pessimistico&quot;, &quot;spesa&quot;: &quot;Lead Gen budget mese&quot;, &quot;lead&quot;: &quot;Previsionale 36M pessimistico&quot;, &quot;fatturato&quot;: &quot;Previsionale 36M pessimistico&quot;, &quot;impression&quot;: &quot;stima: budget €2400 ÷ CPM €15.21&quot;, &quot;reach&quot;: &quot;stima: impression × copertura/impression attuale&quot;};
-const DATA = {&quot;giorno&quot;: {&quot;label&quot;: &quot;Oggi · 13/12/2026&quot;, &quot;elapsed&quot;: 1.0, &quot;ndAppt&quot;: true, &quot;v&quot;: {&quot;impression&quot;: 744, &quot;reach&quot;: 640, &quot;lead&quot;: 0, &quot;apt2&quot;: null, &quot;apt3&quot;: null, &quot;chiusure&quot;: null, &quot;fatturato&quot;: null, &quot;spesa&quot;: 0}}, &quot;settimana&quot;: {&quot;label&quot;: &quot;Ultimi 7 giorni&quot;, &quot;elapsed&quot;: 1.0, &quot;ndAppt&quot;: true, &quot;v&quot;: {&quot;impression&quot;: 34361, &quot;reach&quot;: 20860, &quot;lead&quot;: 17, &quot;apt2&quot;: null, &quot;apt3&quot;: null, &quot;chiusure&quot;: null, &quot;fatturato&quot;: null, &quot;spesa&quot;: 486}}, &quot;precedente&quot;: {&quot;label&quot;: &quot;Novembre 2026 · mese chiuso&quot;, &quot;elapsed&quot;: 1.0, &quot;ndAppt&quot;: false, &quot;noMeta&quot;: true, &quot;titolo&quot;: &quot;Novembre&quot;, &quot;v&quot;: {&quot;impression&quot;: null, &quot;reach&quot;: null, &quot;lead&quot;: 99, &quot;apt2&quot;: 30, &quot;apt3&quot;: 16, &quot;chiusure&quot;: 4, &quot;fatturato&quot;: 5950, &quot;spesa&quot;: 2365}}, &quot;mese&quot;: {&quot;label&quot;: &quot;Dicembre 2026 · dal 06/12 al 05/01 · giorno 8 di 31&quot;, &quot;elapsed&quot;: 0.25806451612903225, &quot;ndAppt&quot;: false, &quot;titolo&quot;: &quot;Dicembre&quot;, &quot;obj&quot;: {&quot;impression&quot;: 157800, &quot;reach&quot;: 40700, &quot;lead&quot;: 100, &quot;apt2&quot;: 41, &quot;apt3&quot;: 26, &quot;chiusure&quot;: 5.0, &quot;fatturato&quot;: 32000, &quot;spesa&quot;: 2400}, &quot;objNote&quot;: {&quot;lead&quot;: &quot;27,5 lead per cliente (doc Funnel)&quot;, &quot;apt2&quot;: &quot;discovery fatte, 64% diventano demo&quot;, &quot;apt3&quot;: &quot;demo fatte, 20% chiudono&quot;, &quot;chiusure&quot;: &quot;Obiettivo operativo del mese · fabbisogno teorico: 2 venditori&quot;, &quot;fatturato&quot;: &quot;Obiettivo operativo del mese&quot;, &quot;spesa&quot;: &quot;budget ads del mese (Lead Gen)&quot;}, &quot;v&quot;: {&quot;impression&quot;: 39330, &quot;reach&quot;: 10156, &quot;lead&quot;: 26, &quot;apt2&quot;: 7, &quot;apt3&quot;: 3, &quot;chiusure&quot;: null, &quot;fatturato&quot;: 3150, &quot;spesa&quot;: 579}}};
+const OBJ = {&quot;impression&quot;: 156600, &quot;reach&quot;: 40000, &quot;lead&quot;: 100, &quot;apt2&quot;: 41, &quot;apt3&quot;: 26, &quot;chiusure&quot;: 5.0, &quot;fatturato&quot;: 32000, &quot;spesa&quot;: 2400};
+const OBJ_NOTE = {&quot;chiusure&quot;: &quot;Previsionale 36M pessimistico&quot;, &quot;spesa&quot;: &quot;Lead Gen budget mese&quot;, &quot;lead&quot;: &quot;Previsionale 36M pessimistico&quot;, &quot;fatturato&quot;: &quot;Previsionale 36M pessimistico&quot;, &quot;impression&quot;: &quot;stima: budget €2400 ÷ CPM €15.33&quot;, &quot;reach&quot;: &quot;stima: impression × copertura/impression attuale&quot;};
+const DATA = {&quot;giorno&quot;: {&quot;label&quot;: &quot;Oggi · 13/12/2026&quot;, &quot;elapsed&quot;: 1.0, &quot;ndAppt&quot;: true, &quot;v&quot;: {&quot;impression&quot;: 1897, &quot;reach&quot;: 1446, &quot;lead&quot;: 0, &quot;apt2&quot;: null, &quot;apt3&quot;: null, &quot;chiusure&quot;: null, &quot;fatturato&quot;: null, &quot;spesa&quot;: 0}}, &quot;settimana&quot;: {&quot;label&quot;: &quot;Ultimi 7 giorni&quot;, &quot;elapsed&quot;: 1.0, &quot;ndAppt&quot;: true, &quot;v&quot;: {&quot;impression&quot;: 35515, &quot;reach&quot;: 21666, &quot;lead&quot;: 17, &quot;apt2&quot;: null, &quot;apt3&quot;: null, &quot;chiusure&quot;: null, &quot;fatturato&quot;: null, &quot;spesa&quot;: 486}}, &quot;precedente&quot;: {&quot;label&quot;: &quot;Novembre 2026 · mese chiuso&quot;, &quot;elapsed&quot;: 1.0, &quot;ndAppt&quot;: false, &quot;noMeta&quot;: true, &quot;titolo&quot;: &quot;Novembre&quot;, &quot;v&quot;: {&quot;impression&quot;: null, &quot;reach&quot;: null, &quot;lead&quot;: 99, &quot;apt2&quot;: 30, &quot;apt3&quot;: 16, &quot;chiusure&quot;: 4, &quot;fatturato&quot;: 5950, &quot;spesa&quot;: 2365}}, &quot;mese&quot;: {&quot;label&quot;: &quot;Dicembre 2026 · dal 06/12 al 05/01 · giorno 8 di 31&quot;, &quot;elapsed&quot;: 0.25806451612903225, &quot;ndAppt&quot;: false, &quot;titolo&quot;: &quot;Dicembre&quot;, &quot;obj&quot;: {&quot;impression&quot;: 156600, &quot;reach&quot;: 40000, &quot;lead&quot;: 100, &quot;apt2&quot;: 41, &quot;apt3&quot;: 26, &quot;chiusure&quot;: 5.0, &quot;fatturato&quot;: 32000, &quot;spesa&quot;: 2400}, &quot;objNote&quot;: {&quot;lead&quot;: &quot;27,5 lead per cliente (doc Funnel)&quot;, &quot;apt2&quot;: &quot;discovery fatte, 64% diventano demo&quot;, &quot;apt3&quot;: &quot;demo fatte, 20% chiudono&quot;, &quot;chiusure&quot;: &quot;Obiettivo operativo del mese · fabbisogno teorico: 2 venditori&quot;, &quot;fatturato&quot;: &quot;Obiettivo operativo del mese&quot;, &quot;spesa&quot;: &quot;budget ads del mese (Lead Gen)&quot;}, &quot;v&quot;: {&quot;impression&quot;: 40484, &quot;reach&quot;: 10344, &quot;lead&quot;: 26, &quot;apt2&quot;: 7, &quot;apt3&quot;: 3, &quot;chiusure&quot;: null, &quot;fatturato&quot;: 3150, &quot;spesa&quot;: 579}}};
 const METRICS = [{k:&quot;impression&quot;,name:&quot;Impression&quot;,fmt:&quot;int&quot;},{k:&quot;reach&quot;,name:&quot;Copertura&quot;,fmt:&quot;int&quot;},{k:&quot;lead&quot;,name:&quot;Lead&quot;,fmt:&quot;int&quot;,extra:&quot;CPL €25&quot;},{k:&quot;apt2&quot;,name:&quot;Appuntamenti 2°&quot;,fmt:&quot;int&quot;,sub:&quot;Discovery&quot;},{k:&quot;apt3&quot;,name:&quot;Appuntamenti 3°&quot;,fmt:&quot;int&quot;,sub:&quot;Demo&quot;},{k:&quot;chiusure&quot;,name:&quot;Chiusure&quot;,fmt:&quot;int&quot;},{k:&quot;fatturato&quot;,name:&quot;Fatturato incassato&quot;,fmt:&quot;eur&quot;},{k:&quot;spesa&quot;,name:&quot;Spesa ads&quot;,fmt:&quot;eur&quot;}];
-const FUNNEL = {&quot;titolo&quot;: &quot;Novembre 2026&quot;, &quot;steps&quot;: [{&quot;n&quot;: &quot;Lead&quot;, &quot;v&quot;: 99, &quot;o&quot;: 121, &quot;col&quot;: &quot;var(--accent)&quot;}, {&quot;n&quot;: &quot;2° apt · Discovery&quot;, &quot;v&quot;: 30, &quot;o&quot;: 34, &quot;col&quot;: &quot;var(--accent2)&quot;}, {&quot;n&quot;: &quot;3° apt · Demo&quot;, &quot;v&quot;: 16, &quot;o&quot;: 22, &quot;col&quot;: &quot;#c77dff&quot;}, {&quot;n&quot;: &quot;Chiusure&quot;, &quot;v&quot;: 4, &quot;o&quot;: 4.4, &quot;col&quot;: &quot;var(--green)&quot;}, {&quot;n&quot;: &quot;Fatturato incassato&quot;, &quot;v&quot;: 5950, &quot;o&quot;: 22406, &quot;col&quot;: &quot;var(--amber)&quot;, &quot;eur&quot;: true}], &quot;conv&quot;: [{&quot;lbl&quot;: &quot;CR lead→2°&quot;, &quot;val&quot;: &quot;26,9%&quot;, &quot;s&quot;: &quot;r&quot;}, {&quot;lbl&quot;: &quot;show→demo&quot;, &quot;val&quot;: &quot;75,0%&quot;, &quot;s&quot;: &quot;g&quot;}, {&quot;lbl&quot;: &quot;close demo&quot;, &quot;val&quot;: &quot;0,0%&quot;, &quot;s&quot;: &quot;r&quot;}], &quot;sem&quot;: [{&quot;l&quot;: &quot;CR lead→2apt&quot;, &quot;v&quot;: &quot;26,9%&quot;, &quot;t&quot;: &quot;28,4%&quot;, &quot;s&quot;: &quot;r&quot;, &quot;n&quot;: null, &quot;periodo&quot;: &quot;dicembre dal 6 a oggi&quot;}, {&quot;l&quot;: &quot;CR 2→3apt&quot;, &quot;v&quot;: &quot;42,9%&quot;, &quot;t&quot;: &quot;64,0%&quot;, &quot;s&quot;: &quot;r&quot;, &quot;n&quot;: null, &quot;periodo&quot;: &quot;dicembre dal 6 a oggi&quot;}, {&quot;l&quot;: &quot;CR lead→chiuso&quot;, &quot;v&quot;: &quot;0,0%&quot;, &quot;t&quot;: &quot;3,6%&quot;, &quot;s&quot;: &quot;r&quot;, &quot;n&quot;: null, &quot;periodo&quot;: &quot;dicembre dal 6 a oggi&quot;}, {&quot;l&quot;: &quot;Show disc (2apt)&quot;, &quot;v&quot;: &quot;70,0%&quot;, &quot;t&quot;: &quot;60,0%&quot;, &quot;s&quot;: &quot;g&quot;, &quot;n&quot;: &quot;7 su 10 con esito&quot;, &quot;periodo&quot;: &quot;dicembre dal 6 a oggi&quot;}, {&quot;l&quot;: &quot;Show demo (3apt)&quot;, &quot;v&quot;: &quot;75,0%&quot;, &quot;t&quot;: &quot;70,0%&quot;, &quot;s&quot;: &quot;g&quot;, &quot;n&quot;: &quot;3 su 4 con esito&quot;, &quot;periodo&quot;: &quot;dicembre dal 6 a oggi&quot;}, {&quot;l&quot;: &quot;Close disc&quot;, &quot;v&quot;: &quot;0,0%&quot;, &quot;t&quot;: &quot;12,8%&quot;, &quot;s&quot;: &quot;r&quot;, &quot;n&quot;: null, &quot;periodo&quot;: &quot;dicembre dal 6 a oggi&quot;}, {&quot;l&quot;: &quot;Close demo&quot;, &quot;v&quot;: &quot;0,0%&quot;, &quot;t&quot;: &quot;20,0%&quot;, &quot;s&quot;: &quot;r&quot;, &quot;n&quot;: null, &quot;periodo&quot;: &quot;dicembre dal 6 a oggi&quot;}]};
-const FUNNEL_CUR = {&quot;titolo&quot;: &quot;Dicembre 2026&quot;, &quot;steps&quot;: [{&quot;n&quot;: &quot;Lead&quot;, &quot;v&quot;: 26, &quot;o&quot;: 100, &quot;col&quot;: &quot;var(--accent)&quot;}, {&quot;n&quot;: &quot;2° apt · Discovery&quot;, &quot;v&quot;: 7, &quot;o&quot;: 41, &quot;col&quot;: &quot;var(--accent2)&quot;}, {&quot;n&quot;: &quot;3° apt · Demo&quot;, &quot;v&quot;: 3, &quot;o&quot;: 26, &quot;col&quot;: &quot;#c77dff&quot;}, {&quot;n&quot;: &quot;Chiusure&quot;, &quot;v&quot;: null, &quot;o&quot;: 5.0, &quot;col&quot;: &quot;var(--green)&quot;}, {&quot;n&quot;: &quot;Fatturato incassato&quot;, &quot;v&quot;: 3150, &quot;o&quot;: 32000, &quot;col&quot;: &quot;var(--amber)&quot;, &quot;eur&quot;: true}]};
+const FUNNEL = {&quot;titolo&quot;: &quot;Novembre 2026&quot;, &quot;steps&quot;: [{&quot;n&quot;: &quot;Lead&quot;, &quot;v&quot;: 99, &quot;o&quot;: 121, &quot;col&quot;: &quot;var(--accent)&quot;}, {&quot;n&quot;: &quot;2° apt · Discovery&quot;, &quot;v&quot;: 30, &quot;o&quot;: 34, &quot;col&quot;: &quot;var(--accent2)&quot;}, {&quot;n&quot;: &quot;3° apt · Demo&quot;, &quot;v&quot;: 16, &quot;o&quot;: 22, &quot;col&quot;: &quot;var(--gold)&quot;}, {&quot;n&quot;: &quot;Chiusure&quot;, &quot;v&quot;: 4, &quot;o&quot;: 4.4, &quot;col&quot;: &quot;var(--green)&quot;}, {&quot;n&quot;: &quot;Fatturato incassato&quot;, &quot;v&quot;: 5950, &quot;o&quot;: 22406, &quot;col&quot;: &quot;var(--amber)&quot;, &quot;eur&quot;: true}], &quot;conv&quot;: [{&quot;lbl&quot;: &quot;CR lead→2°&quot;, &quot;val&quot;: &quot;26,9%&quot;, &quot;s&quot;: &quot;r&quot;}, {&quot;lbl&quot;: &quot;show→demo&quot;, &quot;val&quot;: &quot;75,0%&quot;, &quot;s&quot;: &quot;g&quot;}, {&quot;lbl&quot;: &quot;close demo&quot;, &quot;val&quot;: &quot;0,0%&quot;, &quot;s&quot;: &quot;r&quot;}], &quot;sem&quot;: [{&quot;l&quot;: &quot;CR lead→2apt&quot;, &quot;v&quot;: &quot;26,9%&quot;, &quot;t&quot;: &quot;28,4%&quot;, &quot;s&quot;: &quot;r&quot;, &quot;n&quot;: null, &quot;periodo&quot;: &quot;dicembre dal 6 a oggi&quot;}, {&quot;l&quot;: &quot;CR 2→3apt&quot;, &quot;v&quot;: &quot;42,9%&quot;, &quot;t&quot;: &quot;64%&quot;, &quot;s&quot;: &quot;r&quot;, &quot;n&quot;: null, &quot;periodo&quot;: &quot;dicembre dal 6 a oggi&quot;}, {&quot;l&quot;: &quot;CR lead→chiuso&quot;, &quot;v&quot;: &quot;0,0%&quot;, &quot;t&quot;: &quot;3,6%&quot;, &quot;s&quot;: &quot;r&quot;, &quot;n&quot;: null, &quot;periodo&quot;: &quot;dicembre dal 6 a oggi&quot;}, {&quot;l&quot;: &quot;Show disc (2apt)&quot;, &quot;v&quot;: &quot;70,0%&quot;, &quot;t&quot;: &quot;60%&quot;, &quot;s&quot;: &quot;g&quot;, &quot;n&quot;: &quot;7 su 10 con esito&quot;, &quot;periodo&quot;: &quot;dicembre dal 6 a oggi&quot;}, {&quot;l&quot;: &quot;Show demo (3apt)&quot;, &quot;v&quot;: &quot;75,0%&quot;, &quot;t&quot;: &quot;64%&quot;, &quot;s&quot;: &quot;g&quot;, &quot;n&quot;: &quot;3 su 4 con esito&quot;, &quot;periodo&quot;: &quot;dicembre dal 6 a oggi&quot;}, {&quot;l&quot;: &quot;Close disc&quot;, &quot;v&quot;: &quot;0,0%&quot;, &quot;t&quot;: &quot;12,8%&quot;, &quot;s&quot;: &quot;r&quot;, &quot;n&quot;: null, &quot;periodo&quot;: &quot;dicembre dal 6 a oggi&quot;}, {&quot;l&quot;: &quot;Close demo&quot;, &quot;v&quot;: &quot;0,0%&quot;, &quot;t&quot;: &quot;20%&quot;, &quot;s&quot;: &quot;r&quot;, &quot;n&quot;: null, &quot;periodo&quot;: &quot;dicembre dal 6 a oggi&quot;}]};
+const FUNNEL_CUR = {&quot;titolo&quot;: &quot;Dicembre 2026&quot;, &quot;steps&quot;: [{&quot;n&quot;: &quot;Lead&quot;, &quot;v&quot;: 26, &quot;o&quot;: 100, &quot;col&quot;: &quot;var(--accent)&quot;}, {&quot;n&quot;: &quot;2° apt · Discovery&quot;, &quot;v&quot;: 7, &quot;o&quot;: 41, &quot;col&quot;: &quot;var(--accent2)&quot;}, {&quot;n&quot;: &quot;3° apt · Demo&quot;, &quot;v&quot;: 3, &quot;o&quot;: 26, &quot;col&quot;: &quot;var(--gold)&quot;}, {&quot;n&quot;: &quot;Chiusure&quot;, &quot;v&quot;: null, &quot;o&quot;: 5.0, &quot;col&quot;: &quot;var(--green)&quot;}, {&quot;n&quot;: &quot;Fatturato incassato&quot;, &quot;v&quot;: 3150, &quot;o&quot;: 32000, &quot;col&quot;: &quot;var(--amber)&quot;, &quot;eur&quot;: true}]};
 const MONTHS = [&quot;Apr&quot;, &quot;Mag&quot;, &quot;Giu&quot;, &quot;Lug&quot;, &quot;Ago&quot;, &quot;Set&quot;, &quot;Ott&quot;, &quot;Nov&quot;, &quot;Dic&quot;];
-const SERIES = {&quot;lead&quot;: {&quot;title&quot;: &quot;Lead / mese&quot;, &quot;unit&quot;: &quot;&quot;, &quot;data&quot;: [58, 45, 65, 42, 72, 136, 117, 99, 26], &quot;col&quot;: &quot;var(--accent)&quot;}, &quot;spesa&quot;: {&quot;title&quot;: &quot;Spesa ads €&quot;, &quot;unit&quot;: &quot;€&quot;, &quot;data&quot;: [900, 755, 1090, 1296, 1194, 2204, 2211, 2365, 579], &quot;col&quot;: &quot;var(--amber)&quot;}, &quot;cpl&quot;: {&quot;title&quot;: &quot;CPL €&quot;, &quot;unit&quot;: &quot;€&quot;, &quot;data&quot;: [15.52, 16.78, 16.77, 30.86, 16.58, 16.2, 18.9, 27.83, 25.16], &quot;col&quot;: &quot;var(--red)&quot;, &quot;soglia&quot;: 22}, &quot;incassato&quot;: {&quot;title&quot;: &quot;Incassato €&quot;, &quot;unit&quot;: &quot;€&quot;, &quot;data&quot;: [0, 0, 2800, 14100, 2140, 26960, 13350, 5950, 3150], &quot;col&quot;: &quot;var(--green)&quot;}};
+const SERIES = {&quot;lead&quot;: {&quot;title&quot;: &quot;Lead / mese&quot;, &quot;unit&quot;: &quot;&quot;, &quot;data&quot;: [58, 45, 65, 42, 72, 136, 117, 99, 26], &quot;col&quot;: &quot;var(--accent)&quot;}, &quot;spesa&quot;: {&quot;title&quot;: &quot;Spesa ads €&quot;, &quot;unit&quot;: &quot;€&quot;, &quot;data&quot;: [900, 755, 1090, 1296, 1194, 2204, 2211, 2365, 579], &quot;col&quot;: &quot;var(--amber)&quot;}, &quot;cpl&quot;: {&quot;title&quot;: &quot;CPL €&quot;, &quot;unit&quot;: &quot;€&quot;, &quot;data&quot;: [15.52, 16.78, 16.77, 30.86, 16.58, 16.2, 18.9, 27.83, 25.16], &quot;col&quot;: &quot;var(--red)&quot;, &quot;soglia&quot;: 24}, &quot;incassato&quot;: {&quot;title&quot;: &quot;Incassato €&quot;, &quot;unit&quot;: &quot;€&quot;, &quot;data&quot;: [800, 1700, 2800, 14100, 2140, 26960, 13350, 5950, 3150], &quot;col&quot;: &quot;var(--green)&quot;, &quot;fonte&quot;: &quot;Report Mensile Acquisizione, Incassato Cash&quot;}};
 const MILESTONE = {&quot;lead&quot;: 660, &quot;demo&quot;: 113, &quot;vendite&quot;: 29, &quot;fatturato&quot;: 96350, &quot;spesa&quot;: 12594.22, &quot;target&quot;: {&quot;lead&quot;: 4591, &quot;spesa&quot;: 125650, &quot;demo&quot;: 829, &quot;vendite_nuove&quot;: 167, &quot;rinnovi&quot;: 86, &quot;vendite&quot;: 253, &quot;fatturato&quot;: 1000000}, &quot;nota&quot;: &quot;Riferimento cumulativo da aprile 2026 a maggio 2028. 4.591 lead, €125.650 di budget ads e 829 demo di acquisizione presentate. 253 contratti, di cui 167 nuovi e 86 rinnovi. Fonte: Scenari 1M, sezione del milione cumulato.&quot;};
 const PREV = [{&quot;m&quot;: &quot;Gen 27&quot;, &quot;inc&quot;: 29216, &quot;cl&quot;: 20}, {&quot;m&quot;: &quot;Feb 27&quot;, &quot;inc&quot;: 36392, &quot;cl&quot;: 22}, {&quot;m&quot;: &quot;Mar 27&quot;, &quot;inc&quot;: 42763, &quot;cl&quot;: 24}, {&quot;m&quot;: &quot;Apr 27&quot;, &quot;inc&quot;: 36917, &quot;cl&quot;: 29}];
 const FORECAST = [{&quot;fe&quot;: 16080, &quot;be&quot;: 3600, &quot;cs&quot;: 1200, &quot;inc&quot;: 20880, &quot;ads&quot;: 2400, &quot;col&quot;: 4356, &quot;str&quot;: 626, &quot;bon&quot;: 626, &quot;pre&quot;: 0, &quot;net&quot;: 12871, &quot;mrr&quot;: 17484, &quot;cl&quot;: 19.5, &quot;m&quot;: &quot;dic 2026&quot;}, {&quot;fe&quot;: 18906, &quot;be&quot;: 9110, &quot;cs&quot;: 1200, &quot;inc&quot;: 29216, &quot;ads&quot;: 3438, &quot;col&quot;: 6023, &quot;str&quot;: 876, &quot;bon&quot;: 876, &quot;pre&quot;: 0, &quot;net&quot;: 18003, &quot;mrr&quot;: 18351, &quot;cl&quot;: 20.6, &quot;m&quot;: &quot;gen 2027&quot;}, {&quot;fe&quot;: 18906, &quot;be&quot;: 16040, &quot;cs&quot;: 1445, &quot;inc&quot;: 36392, &quot;ads&quot;: 3438, &quot;col&quot;: 7495, &quot;str&quot;: 1092, &quot;bon&quot;: 1092, &quot;pre&quot;: 0, &quot;net&quot;: 23276, &quot;mrr&quot;: 19611, &quot;cl&quot;: 22.1, &quot;m&quot;: &quot;feb 2027&quot;}, {&quot;fe&quot;: 22688, &quot;be&quot;: 18630, &quot;cs&quot;: 1445, &quot;inc&quot;: 42763, &quot;ads&quot;: 4125, &quot;col&quot;: 8769, &quot;str&quot;: 1283, &quot;bon&quot;: 1283, &quot;pre&quot;: 0, &quot;net&quot;: 27303, &quot;mrr&quot;: 21808, &quot;cl&quot;: 24.8, &quot;m&quot;: &quot;mar 2027&quot;}, {&quot;fe&quot;: 22688, &quot;be&quot;: 12495, &quot;cs&quot;: 1735, &quot;inc&quot;: 36917, &quot;ads&quot;: 4125, &quot;col&quot;: 7644, &quot;str&quot;: 1108, &quot;bon&quot;: 1108, &quot;pre&quot;: 0, &quot;net&quot;: 22933, &quot;mrr&quot;: 25394, &quot;cl&quot;: 29.1, &quot;m&quot;: &quot;apr 2027&quot;}, {&quot;fe&quot;: 26469, &quot;be&quot;: 14783, &quot;cs&quot;: 1735, &quot;inc&quot;: 42986, &quot;ads&quot;: 4813, &quot;col&quot;: 8857, &quot;str&quot;: 1290, &quot;bon&quot;: 1290, &quot;pre&quot;: 10000, &quot;net&quot;: 16737, &quot;mrr&quot;: 28420, &quot;cl&quot;: 32.7, &quot;m&quot;: &quot;mag 2027&quot;}, {&quot;fe&quot;: 26469, &quot;be&quot;: 14343, &quot;cs&quot;: 2024, &quot;inc&quot;: 42835, &quot;ads&quot;: 4813, &quot;col&quot;: 8871, &quot;str&quot;: 1285, &quot;bon&quot;: 1285, &quot;pre&quot;: 0, &quot;net&quot;: 26582, &quot;mrr&quot;: 31938, &quot;cl&quot;: 36.9, &quot;m&quot;: &quot;giu 2027&quot;}, {&quot;fe&quot;: 30250, &quot;be&quot;: 14527, &quot;cs&quot;: 2024, &quot;inc&quot;: 46801, &quot;ads&quot;: 5500, &quot;col&quot;: 9664, &quot;str&quot;: 1404, &quot;bon&quot;: 1404, &quot;pre&quot;: 0, &quot;net&quot;: 28829, &quot;mrr&quot;: 35817, &quot;cl&quot;: 41.5, &quot;m&quot;: &quot;lug 2027&quot;}, {&quot;fe&quot;: 30250, &quot;be&quot;: 16459, &quot;cs&quot;: 2313, &quot;inc&quot;: 49022, &quot;ads&quot;: 5500, &quot;col&quot;: 10151, &quot;str&quot;: 1471, &quot;bon&quot;: 1471, &quot;pre&quot;: 0, &quot;net&quot;: 30429, &quot;mrr&quot;: 38845, &quot;cl&quot;: 45.1, &quot;m&quot;: &quot;ago 2027&quot;}, {&quot;fe&quot;: 34031, &quot;be&quot;: 22583, &quot;cs&quot;: 2313, &quot;inc&quot;: 58927, &quot;ads&quot;: 6188, &quot;col&quot;: 12132, &quot;str&quot;: 1768, &quot;bon&quot;: 1768, &quot;pre&quot;: 0, &quot;net&quot;: 37071, &quot;mrr&quot;: 42303, &quot;cl&quot;: 49.3, &quot;m&quot;: &quot;set 2027&quot;}, {&quot;fe&quot;: 34031, &quot;be&quot;: 23300, &quot;cs&quot;: 2602, &quot;inc&quot;: 59933, &quot;ads&quot;: 6188, &quot;col&quot;: 12377, &quot;str&quot;: 1798, &quot;bon&quot;: 1798, &quot;pre&quot;: 0, &quot;net&quot;: 37773, &quot;mrr&quot;: 45346, &quot;cl&quot;: 52.8, &quot;m&quot;: &quot;ott 2027&quot;}, {&quot;fe&quot;: 37813, &quot;be&quot;: 18710, &quot;cs&quot;: 2602, &quot;inc&quot;: 59124, &quot;ads&quot;: 6875, &quot;col&quot;: 12215, &quot;str&quot;: 1774, &quot;bon&quot;: 1774, &quot;pre&quot;: 0, &quot;net&quot;: 36487, &quot;mrr&quot;: 48477, &quot;cl&quot;: 56.4, &quot;m&quot;: &quot;nov 2027&quot;}];
 const FORECAST_2027 = [{&quot;m&quot;: &quot;gen 2027&quot;, &quot;cel&quot;: {&quot;nuovi&quot;: &quot;K33&quot;, &quot;parco&quot;: &quot;C33&quot;, &quot;mrr&quot;: &quot;Y33&quot;, &quot;inc&quot;: &quot;R33&quot;}, &quot;nuovi&quot;: 4.8, &quot;parco&quot;: 20.6, &quot;mrr&quot;: 18351, &quot;inc&quot;: 29216, &quot;stato&quot;: &quot;futuro&quot;, &quot;reale&quot;: null}, {&quot;m&quot;: &quot;feb 2027&quot;, &quot;cel&quot;: {&quot;nuovi&quot;: &quot;K34&quot;, &quot;parco&quot;: &quot;C34&quot;, &quot;mrr&quot;: &quot;Y34&quot;, &quot;inc&quot;: &quot;R34&quot;}, &quot;nuovi&quot;: 4.8, &quot;parco&quot;: 22.1, &quot;mrr&quot;: 19611, &quot;inc&quot;: 36392, &quot;stato&quot;: &quot;futuro&quot;, &quot;reale&quot;: null}, {&quot;m&quot;: &quot;mar 2027&quot;, &quot;cel&quot;: {&quot;nuovi&quot;: &quot;K35&quot;, &quot;parco&quot;: &quot;C35&quot;, &quot;mrr&quot;: &quot;Y35&quot;, &quot;inc&quot;: &quot;R35&quot;}, &quot;nuovi&quot;: 5.8, &quot;parco&quot;: 24.8, &quot;mrr&quot;: 21808, &quot;inc&quot;: 42763, &quot;stato&quot;: &quot;futuro&quot;, &quot;reale&quot;: null}, {&quot;m&quot;: &quot;apr 2027&quot;, &quot;cel&quot;: {&quot;nuovi&quot;: &quot;K36&quot;, &quot;parco&quot;: &quot;C36&quot;, &quot;mrr&quot;: &quot;Y36&quot;, &quot;inc&quot;: &quot;R36&quot;}, &quot;nuovi&quot;: 5.8, &quot;parco&quot;: 29.1, &quot;mrr&quot;: 25394, &quot;inc&quot;: 36917, &quot;stato&quot;: &quot;futuro&quot;, &quot;reale&quot;: null}, {&quot;m&quot;: &quot;mag 2027&quot;, &quot;cel&quot;: {&quot;nuovi&quot;: &quot;K37&quot;, &quot;parco&quot;: &quot;C37&quot;, &quot;mrr&quot;: &quot;Y37&quot;, &quot;inc&quot;: &quot;R37&quot;}, &quot;nuovi&quot;: 6.7, &quot;parco&quot;: 32.7, &quot;mrr&quot;: 28420, &quot;inc&quot;: 42986, &quot;stato&quot;: &quot;futuro&quot;, &quot;reale&quot;: null}, {&quot;m&quot;: &quot;giu 2027&quot;, &quot;cel&quot;: {&quot;nuovi&quot;: &quot;K38&quot;, &quot;parco&quot;: &quot;C38&quot;, &quot;mrr&quot;: &quot;Y38&quot;, &quot;inc&quot;: &quot;R38&quot;}, &quot;nuovi&quot;: 6.7, &quot;parco&quot;: 36.9, &quot;mrr&quot;: 31938, &quot;inc&quot;: 42835, &quot;stato&quot;: &quot;futuro&quot;, &quot;reale&quot;: null}, {&quot;m&quot;: &quot;lug 2027&quot;, &quot;cel&quot;: {&quot;nuovi&quot;: &quot;K39&quot;, &quot;parco&quot;: &quot;C39&quot;, &quot;mrr&quot;: &quot;Y39&quot;, &quot;inc&quot;: &quot;R39&quot;}, &quot;nuovi&quot;: 7.7, &quot;parco&quot;: 41.5, &quot;mrr&quot;: 35817, &quot;inc&quot;: 46801, &quot;stato&quot;: &quot;futuro&quot;, &quot;reale&quot;: null}, {&quot;m&quot;: &quot;ago 2027&quot;, &quot;cel&quot;: {&quot;nuovi&quot;: &quot;K40&quot;, &quot;parco&quot;: &quot;C40&quot;, &quot;mrr&quot;: &quot;Y40&quot;, &quot;inc&quot;: &quot;R40&quot;}, &quot;nuovi&quot;: 7.7, &quot;parco&quot;: 45.1, &quot;mrr&quot;: 38845, &quot;inc&quot;: 49022, &quot;stato&quot;: &quot;futuro&quot;, &quot;reale&quot;: null}, {&quot;m&quot;: &quot;set 2027&quot;, &quot;cel&quot;: {&quot;nuovi&quot;: &quot;K41&quot;, &quot;parco&quot;: &quot;C41&quot;, &quot;mrr&quot;: &quot;Y41&quot;, &quot;inc&quot;: &quot;R41&quot;}, &quot;nuovi&quot;: 8.7, &quot;parco&quot;: 49.3, &quot;mrr&quot;: 42303, &quot;inc&quot;: 58927, &quot;stato&quot;: &quot;futuro&quot;, &quot;reale&quot;: null}, {&quot;m&quot;: &quot;ott 2027&quot;, &quot;cel&quot;: {&quot;nuovi&quot;: &quot;K42&quot;, &quot;parco&quot;: &quot;C42&quot;, &quot;mrr&quot;: &quot;Y42&quot;, &quot;inc&quot;: &quot;R42&quot;}, &quot;nuovi&quot;: 8.7, &quot;parco&quot;: 52.8, &quot;mrr&quot;: 45346, &quot;inc&quot;: 59933, &quot;stato&quot;: &quot;futuro&quot;, &quot;reale&quot;: null}, {&quot;m&quot;: &quot;nov 2027&quot;, &quot;cel&quot;: {&quot;nuovi&quot;: &quot;K43&quot;, &quot;parco&quot;: &quot;C43&quot;, &quot;mrr&quot;: &quot;Y43&quot;, &quot;inc&quot;: &quot;R43&quot;}, &quot;nuovi&quot;: 9.6, &quot;parco&quot;: 56.4, &quot;mrr&quot;: 48477, &quot;inc&quot;: 59124, &quot;stato&quot;: &quot;futuro&quot;, &quot;reale&quot;: null}, {&quot;m&quot;: &quot;dic 2027&quot;, &quot;cel&quot;: {&quot;nuovi&quot;: &quot;K44&quot;, &quot;parco&quot;: &quot;C44&quot;, &quot;mrr&quot;: &quot;Y44&quot;, &quot;inc&quot;: &quot;R44&quot;}, &quot;nuovi&quot;: 9.6, &quot;parco&quot;: 61.0, &quot;mrr&quot;: 52197, &quot;inc&quot;: 63409, &quot;stato&quot;: &quot;futuro&quot;, &quot;reale&quot;: null}];
 const FORECAST_2027_HDR = {&quot;nuovi&quot;: &quot;Nuovi lordi (acquisiti da ads)&quot;, &quot;parco&quot;: &quot;Tot clienti&quot;, &quot;mrr&quot;: &quot;MRR atteso €&quot;, &quot;inc&quot;: &quot;Incasso totale € (front + back)&quot;};
-const COHERENCE = [{&quot;s&quot;: &quot;ok&quot;, &quot;t&quot;: &quot;&lt;b&gt;Meta API diretta&lt;/b&gt;: impression 39330, copertura 10156, click 572 lette da act_859478370532394 (nessun Windsor).&quot;}, {&quot;s&quot;: &quot;ok&quot;, &quot;t&quot;: &quot;&lt;b&gt;MRR attivo €11.867 · 15 clienti&lt;/b&gt; letti dal canonico Lista Clienti (Dashboard!B19/B20), stessa fonte del cockpit.&quot;}, {&quot;s&quot;: &quot;ok&quot;, &quot;t&quot;: &quot;&lt;b&gt;Lead dicembre = 26&lt;/b&gt; (ads + inbound, Bussola dal Lead Gen B49; le righe ads giornaliere ne contano 23, usate per il CPL), righe dal 06/12 al 13/12 (regola del 5). Spesa €578, obiettivo €2400.&quot;}, {&quot;s&quot;: &quot;ok&quot;, &quot;t&quot;: &quot;&lt;b&gt;Mese contabile Dicembre: dal 06/12 al 05/01&lt;/b&gt; (regola del 5). Lead, spesa ads, impression, appuntamenti, chiusure e incassato contano tutti in questa finestra.&quot;}, {&quot;s&quot;: &quot;ok&quot;, &quot;t&quot;: &quot;&lt;b&gt;Coerente col cockpit&lt;/b&gt;: MRR/clienti/chiusure/funnel presi dagli stessi fogli canonici (Lista, KPI Vendite, Scorecard).&quot;}, {&quot;s&quot;: &quot;ok&quot;, &quot;t&quot;: &quot;&lt;b&gt;Appuntamenti dicembre: 7 discovery e 3 demo fatte&lt;/b&gt; dal CRM, call dal 06/12 a oggi (regola del 5). Il consuntivo si conferma alla chiusura del mese.&quot;}];
+const COHERENCE = [{&quot;s&quot;: &quot;ok&quot;, &quot;t&quot;: &quot;&lt;b&gt;Meta API diretta&lt;/b&gt;: impression 40484, copertura 10344, click 593 lette da act_859478370532394 (nessun Windsor).&quot;}, {&quot;s&quot;: &quot;ok&quot;, &quot;t&quot;: &quot;&lt;b&gt;MRR attivo €11.867 · 15 clienti&lt;/b&gt; letti dal canonico Lista Clienti (Dashboard!B19/B20), stessa fonte del cockpit.&quot;}, {&quot;s&quot;: &quot;ok&quot;, &quot;t&quot;: &quot;&lt;b&gt;Lead dicembre = 26&lt;/b&gt; (ads + inbound, Bussola dal Lead Gen B49; le righe ads giornaliere ne contano 23, usate per il CPL), righe dal 06/12 al 13/12 (regola del 5). Spesa €578, obiettivo €2400.&quot;}, {&quot;s&quot;: &quot;ok&quot;, &quot;t&quot;: &quot;&lt;b&gt;Mese contabile Dicembre: dal 06/12 al 05/01&lt;/b&gt; (regola del 5). Lead, spesa ads, impression, appuntamenti, chiusure e incassato contano tutti in questa finestra.&quot;}, {&quot;s&quot;: &quot;ok&quot;, &quot;t&quot;: &quot;&lt;b&gt;Coerente col cockpit&lt;/b&gt;: MRR/clienti/chiusure/funnel presi dagli stessi fogli canonici (Lista, KPI Vendite, Scorecard).&quot;}, {&quot;s&quot;: &quot;ok&quot;, &quot;t&quot;: &quot;&lt;b&gt;Appuntamenti dicembre: 7 discovery e 3 demo fatte&lt;/b&gt; dal CRM, call dal 06/12 a oggi (regola del 5). Il consuntivo si conferma alla chiusura del mese.&quot;}];
 /*DATA-END*/
 
 /* ---------- render ---------- */
@@ -752,7 +752,7 @@ function renderKPI(p){
 function renderFunnel(){ drawFunnel(&quot;funnel&quot;,FUNNEL,true); if(typeof FUNNEL_CUR!==&quot;undefined&quot;) drawFunnel(&quot;funnelcur&quot;,FUNNEL_CUR,false);
   if(FUNNEL.titolo) document.getElementById(&quot;funneltitle&quot;).textContent=&quot;Funnel &quot;+FUNNEL.titolo+&quot; · consuntivo vs obiettivo&quot;;
   if(typeof FUNNEL_CUR!==&quot;undefined&quot;&amp;&amp;FUNNEL_CUR.titolo) document.getElementById(&quot;funneltitlecur&quot;).textContent=&quot;Funnel &quot;+FUNNEL_CUR.titolo+&quot; · in corso vs benchmark&quot;;
-  document.getElementById(&quot;semlegend&quot;).innerHTML = &quot;Semafori (media tutte le settimane, fonte Scorecard): &quot; +
+  document.getElementById(&quot;semlegend&quot;).innerHTML = &quot;Semafori del mese contabile dal 6 (show dal CRM, conversioni dal Report Mensile; soglie config/soglie_funnel.json): &quot; +
     FUNNEL.sem.map(x=&gt;`&lt;span class=&quot;sem&quot; style=&quot;background:${semColor(x.s)}&quot;&gt;&lt;/span&gt;${x.l} ${x.v} &lt;span style=&quot;color:var(--faint)&quot;&gt;(soglia ${x.t})&lt;/span&gt;`).join(&quot; &amp;nbsp;·&amp;nbsp; &quot;);
 }
 function drawFunnel(id,F,conv){
@@ -761,9 +761,9 @@ function drawFunnel(id,F,conv){
   F.steps.forEach((s,i)=&gt;{
     const step=document.createElement(&quot;div&quot;); step.className=&quot;fstep&quot;;
     const r=(s.o&amp;&amp;s.v!=null)?s.v/s.o:0;
-    const f=x=&gt;fmt(x,s.eur?&quot;eur&quot;:&quot;int&quot;), w=s.eur?r*100:(s.o/maxO)*100;
-    step.innerHTML=`&lt;div class=&quot;fn&quot;&gt;${s.n}&lt;/div&gt;&lt;div class=&quot;fv&quot;&gt;${s.v==null?&quot;&amp;nbsp;&quot;:f(s.v)}&lt;span style=&quot;font-size:13px;color:var(--faint)&quot;&gt; / ${f(s.o)}&lt;/span&gt;&lt;/div&gt;
-      &lt;div class=&quot;fo&quot;&gt;${s.v==null?&quot;vuoto&quot;:Math.round(r*100)+&quot;% dell&#x27;obiettivo&quot;}&lt;/div&gt;
+    const f=x=&gt;fmt(x,s.eur?&quot;eur&quot;:&quot;int&quot;), w=r*100; /* 13/12/2026: la barra e&#x27; l&#x27;avanzamento sull&#x27;obiettivo, per tutti gli step */
+    step.innerHTML=`&lt;div class=&quot;fn&quot;&gt;${s.n}&lt;/div&gt;&lt;div class=&quot;fv&quot;&gt;${s.v==null?&quot;n.d.&quot;:f(s.v)}&lt;span style=&quot;font-size:13px;color:var(--faint)&quot;&gt; / ${s.o==null?&quot;n.d.&quot;:f(s.o)}&lt;/span&gt;&lt;/div&gt;
+      &lt;div class=&quot;fo&quot;&gt;${s.v==null?&quot;dato non ancora disponibile&quot;:Math.round(r*100)+&quot;% dell&#x27;obiettivo&quot;}&lt;/div&gt;
       &lt;div class=&quot;fbar&quot;&gt;&lt;i style=&quot;width:${Math.min(100,Math.max(3,w))}%;background:${s.col};opacity:${.35+Math.min(1,r)*.65}&quot;&gt;&lt;/i&gt;&lt;/div&gt;`;
     el.appendChild(step);
     if(conv&amp;&amp;F.conv&amp;&amp;i&lt;F.conv.length){
@@ -943,28 +943,29 @@ if(window.parent!==window){document.body.style.setProperty(&quot;min-height&quot
   --navy: #0E2454 !important;
   --navy2: #1A3A80 !important;
   --blue: #6EA8FF !important;
-  --accent2: #8FB3FF !important;
-  --violet: #8FB3FF !important;
-  --green: #4FD1A1 !important;
-  --jade: #4FD1A1 !important;
-  --good: #4FD1A1 !important;
-  --ok: #4FD1A1 !important;
-  --amber: #F5B942 !important;
-  --warn: #F5B942 !important;
-  --serious: #FF9A6B !important;
-  --red: #FF7A59 !important;
-  --crit: #FF7A59 !important;
+  --accent2: #E6EDFA !important;
+  --violet: #E6EDFA !important;
+  --green: #9EC1FF !important;
+  --jade: #9EC1FF !important;
+  --good: #9EC1FF !important;
+  --ok: #9EC1FF !important;
+  --amber: #D4A537 !important;
+  --warn: #D4A537 !important;
+  --serious: #E8BC2E !important;
+  --red: #FFD21F !important;
+  --crit: #FFD21F !important;
+  --bad: #FFD21F !important;
   --shadow: 0 10px 30px rgba(0,0,0,.30) !important;
   --shadow-lg: 0 16px 40px rgba(0,0,0,.35) !important;
   --surface-2: rgba(52,98,196,.45) !important;
   --panel-2: rgba(52,98,196,.45) !important;
   --text: #F3F6FD !important;
-  --green-ink: #4FD1A1 !important;
-  --amber-soft: rgba(245,185,66,.16) !important;
-  --gold-soft: rgba(245,185,66,.16) !important;
-  --jade-soft: rgba(79,209,161,.16) !important;
-  --green-soft: rgba(79,209,161,.16) !important;
-  --red-soft: rgba(255,122,89,.16) !important;
+  --green-ink: #9EC1FF !important;
+  --amber-soft: rgba(212,165,55,.16) !important;
+  --gold-soft: rgba(212,165,55,.16) !important;
+  --jade-soft: rgba(158,193,255,.16) !important;
+  --green-soft: rgba(158,193,255,.16) !important;
+  --red-soft: rgba(255,210,31,.16) !important;
   --blue-soft: rgba(110,168,255,.16) !important;
   --border-strong: rgba(150,190,255,.32) !important;
   --line-2: rgba(150,190,255,.32) !important;
@@ -986,18 +987,18 @@ table th { color: #A9BBE0; }
   <!-- ============ CRUSCOTTO (foglio CRUSCOTTO Settimanale) ============ -->
   <section class="view" id="view-cruscotto" role="tabpanel">
     <!-- CRUSCOTTO-START (scritto da motore/cockpit_cruscotto.py --commit, non modificare a mano) -->
-    <div class="banner"><span class="bi">&#8250;</span><span><b>CRUSCOTTO &#8364;18k &#183; FASE 1 entro 31/12/2026.</b> Fonte: foglio <a href="https://docs.google.com/spreadsheets/d/1LfyJpI2BMwNclpArjhK097_DcNc7gj8ISbVvDMyO5Wk/edit" target="_blank" rel="noopener">CRUSCOTTO Settimanale</a>, tab CRUSCOTTO18K &#183; dati del foglio al 13/12/2026<br>Routine: si aggiorna da solo ogni giorno alle 07:00 (job cassa-settimanale: prima kpi_settimana riscrive i KPI nel foglio, poi questo blocco) &#183; ultimo giro 13/12 07:00</span></div>
-    <div class="kpis"><div class="kpi"><span class="rail jade"></span><div class="lab">MRR attivo oggi</div><div class="val jade tnum">&#8364;11.867</div><div class="bar"><i style="width:65.9%"></i></div><div class="sub">solo attivo &#183; il target FASE 1 di &#8364;18.000 si misura su attivi + firmati</div></div><div class="kpi"><span class="rail blue"></span><div class="lab">MRR attivo + firmato</div><div class="val blue tnum">&#8364;13.667</div><div class="bar"><i style="width:75.9%"></i></div><div class="sub">76% del target FASE 1</div></div><div class="kpi"><span class="rail amber"></span><div class="lab">Mancano al target FASE 1</div><div class="val amber tnum">&#8364;4.333</div><div class="sub">target FASE 1 meno MRR a regime</div></div><div class="kpi"><span class="rail violet"></span><div class="lab">Obiettivo del mese</div><div class="val  tnum">&#8364;22.406</div><div class="sub">4,4 chiusure &#183; 121,2 lead &#183; 57,3 discovery e 34,4 demo da fissare</div></div></div>
+    <div class="banner"><span class="bi">&#8250;</span><span><b>CRUSCOTTO &#8364;18k &#183; FASE 1 entro 31/12/2026.</b> Fonte: foglio <a href="https://docs.google.com/spreadsheets/d/1LfyJpI2BMwNclpArjhK097_DcNc7gj8ISbVvDMyO5Wk/edit" target="_blank" rel="noopener">CRUSCOTTO Settimanale</a>, tab CRUSCOTTO18K &#183; dati del foglio al 13/12/2026<br>Routine: si aggiorna da solo ogni giorno alle 07:00 (job cassa-settimanale: prima kpi_settimana riscrive i KPI nel foglio, poi questo blocco) &#183; ultimo giro 13/12 13:30</span></div>
+    <div class="kpis"><div class="kpi"><span class="rail jade"></span><div class="lab">MRR attivo oggi</div><div class="val jade tnum">&#8364;11.867</div><div class="bar"><i style="width:65.9%"></i></div><div class="sub">solo attivo &#183; il target FASE 1 di &#8364;18.000 si misura su attivi + firmati</div></div><div class="kpi"><span class="rail blue"></span><div class="lab">MRR attivo + firmato</div><div class="val blue tnum">&#8364;13.667</div><div class="bar"><i style="width:75.9%"></i></div><div class="sub">76% del target FASE 1</div></div><div class="kpi"><span class="rail amber"></span><div class="lab">Mancano al target FASE 1</div><div class="val amber tnum">&#8364;4.333</div><div class="sub">target FASE 1 meno MRR a regime</div></div><div class="kpi"><span class="rail violet"></span><div class="lab">Obiettivo di dicembre</div><div class="val  tnum">&#8364;32.000</div><div class="sub">incasso &#183; 5 chiusure &#183; 100 lead &#183; 41 discovery e 26 demo fatte &#183; dal 06/12 al 05/01</div></div></div>
     <div class="grid2">
       <div class="card">
         <div class="chead"><div><h3>Mese in corso</h3><div class="csub">ads e lead: Dicembre 2026 (dal 06/12 al 05/01)</div></div></div>
-        <div class="statlist"><div class="statrow"><span class="sk">Incassato cash</span><span class="st">atteso &#8364;20.880 &#183; 15%</span><span class="sv">&#8364;3.150</span></div><div class="statrow"><span class="sk">MRR nuovo del mese</span><span class="st">avvii delivery, regola del 5</span><span class="sv">&#8364;800</span></div><div class="statrow"><span class="sk">Clienti nuovi del mese</span><span class="st">close rate lead &#8594; clienti 0%</span><span class="sv">0</span></div><div class="statrow"><span class="sk">Spesa ads</span><span class="st">budget &#8364;2.400</span><span class="sv">&#8364;586</span></div><div class="statrow"><span class="sk">Lead</span><span class="st">obiettivo 199</span><span class="sv">23</span></div><div class="statrow"><span class="sk">CPL</span><span class="st">obiettivo &#8364;25,98</span><span class="sv">&#8364;25,16</span></div></div>
-        <div class="bar"><i style="width:15.1%"></i></div>
+        <div class="statlist"><div class="statrow"><span class="sk">Incassato cash</span><span class="st">obiettivo &#8364;32.000 &#183; 10% &#183; atteso dal foglio &#8364;20.880</span><span class="sv">&#8364;3.150</span></div><div class="statrow"><span class="sk">MRR nuovo del mese</span><span class="st">avvii delivery, regola del 5</span><span class="sv">&#8364;800</span></div><div class="statrow"><span class="sk">Clienti nuovi del mese</span><span class="st">close rate lead &#8594; clienti 0%</span><span class="sv">0</span></div><div class="statrow"><span class="sk">Spesa ads</span><span class="st">budget &#8364;2.400</span><span class="sv">&#8364;586</span></div><div class="statrow"><span class="sk">Lead</span><span class="st">obiettivo 100</span><span class="sv">23</span></div><div class="statrow"><span class="sk">CPL</span><span class="st">obiettivo &#8364;24</span><span class="sv">&#8364;25,16</span></div></div>
+        <div class="bar"><i style="width:9.8%"></i></div>
       </div>
       <div class="card">
         <div class="chead"><div><h3>KPI della settimana chiusa</h3><div class="csub">Settimana 6 &#8594; 13 dic &#183; 1 su 6 in linea</div></div></div>
-        <div class="statlist"><div class="statrow"><span class="sk">Nuovo MRR / sett</span><span class="st">target ~&#8364;1.016</span><span class="sv">&#8364;800 <span class="chip bad">KO</span></span></div><div class="statrow"><span class="sk">2&#176; apt fatti</span><span class="st">target ~8,8</span><span class="sv">7 <span class="chip bad">KO</span></span></div><div class="statrow"><span class="sk">3&#176; apt fatti</span><span class="st">target ~5,6</span><span class="sv">5 <span class="chip bad">KO</span></span></div><div class="statrow"><span class="sk">Chiusure</span><span class="st">target ~1,13</span><span class="sv">1 <span class="chip bad">KO</span></span></div><div class="statrow"><span class="sk">CPL medio clienti</span><span class="st">target &lt; &#8364;25</span><span class="sv">&#8364;21,64 <span class="chip good">OK</span></span></div><div class="statrow"><span class="sk">Apt fatti dai clienti</span><span class="st">target ~21,0</span><span class="sv">3 <span class="chip bad">KO</span></span></div></div>
-        <div class="fonti">Scritto da kpi_settimana.py il 13/12/2026, settimana 06/12-13/12 chiusa.<br>Apt, show, close, chiusure: Sales Manager Scorecard colonna 6-13/09.<br>Nuovo MRR: avvii delivery della settimana in Lista Clienti (Luca Bianchini 800).<br>Churn per ciclo: 1 meno tasso di rinnovo, Lista Clienti Dashboard B23 (66,67%); nella settimana 0 persi su 14 attivi. Capacita: PM Scorecard, clienti per ruolo su 40.<br>CPL e apt clienti: PM Weekly Scorecard colonna 07/12-13/12; target apt 15 attivi x 6 x 7/30.<br>DA ESITARE sul CRM (passati senza esito, non contati), lettura delle 19:34 del 12/12: demo 1 (Pancrazio Simone Longo), discovery 1 (giuseppe insinna).<br>MRR nuovo: avvii delivery dal 06/12 al 05/01 (regola del 5) in Lista Clienti: Luca Bianchini 800. Scritto da kpi_settimana.py.</div>
+        <div class="statlist"><div class="statrow"><span class="sk">Nuovo MRR / sett</span><span class="st">target ~&#8364;1.016</span><span class="sv">&#8364;800 <span class="chip bad">KO</span></span></div><div class="statrow"><span class="sk">2&#176; apt fatti</span><span class="st">target ~8,8</span><span class="sv">7 <span class="chip bad">KO</span></span></div><div class="statrow"><span class="sk">3&#176; apt fatti</span><span class="st">target ~5,6</span><span class="sv">5 <span class="chip bad">KO</span></span></div><div class="statrow"><span class="sk">Chiusure</span><span class="st">target ~1,13</span><span class="sv">1 <span class="chip bad">KO</span></span></div><div class="statrow"><span class="sk">CPL medio clienti</span><span class="st">target &lt; &#8364;25</span><span class="sv">&#8364;21,24 <span class="chip good">OK</span></span></div><div class="statrow"><span class="sk">Apt fatti dai clienti</span><span class="st">target ~21,0</span><span class="sv">3 <span class="chip bad">KO</span></span></div></div>
+        <div class="fonti">Scritto da kpi_settimana.py il 13/12/2026, settimana 06/12-13/12 chiusa.<br>Apt, show, close, chiusure: Sales Manager Scorecard colonna 6-13/09.<br>Nuovo MRR: avvii delivery della settimana in Lista Clienti (Luca Bianchini 800).<br>Churn per ciclo: 1 meno tasso di rinnovo, Lista Clienti Dashboard B23 (66,67%); nella settimana 0 persi su 14 attivi. Capacita: PM Scorecard, clienti per ruolo su 40.<br>CPL e apt clienti: PM Weekly Scorecard colonna 07/12-13/12; target apt 15 attivi x 6 x 7/30.<br>DA ESITARE sul CRM (passati senza esito, non contati), lettura delle 08:22 del 13/12: demo 1 (Pancrazio Simone Longo), discovery 1 (giuseppe insinna).<br>MRR nuovo: avvii delivery dal 06/12 al 05/01 (regola del 5) in Lista Clienti: Luca Bianchini 800. Scritto da kpi_settimana.py.</div>
       </div>
     </div>
     <div class="grid2">
@@ -1012,7 +1013,7 @@ table th { color: #A9BBE0; }
       </div>
       <div class="card">
         <div class="chead"><div><h3>Tappe verso il milione</h3><div class="csub">cumulato reale contro la tappa</div></div></div>
-        <div class="tappe"><div class="tappa"><div class="tk"><span>Spesa ads</span><span class="tnum"><b>&#8364;12.594,21</b> / &#8364;125.650 &#183; 10%</span></div><div class="bar"><i style="width:10.0%"></i></div></div><div class="tappa"><div class="tk"><span>Lead</span><span class="tnum"><b>659</b> / 4.591 &#183; 14%</span></div><div class="bar"><i style="width:14.4%"></i></div></div><div class="tappa"><div class="tk"><span>Demo di acquisizione presentate</span><span class="tnum"><b>113</b> / 829 &#183; 14%</span></div><div class="bar"><i style="width:13.6%"></i></div></div><div class="tappa"><div class="tk"><span>Vendite totali, nuovi e rinnovi</span><span class="tnum"><b>29</b> / 253 &#183; 11%</span></div><div class="bar"><i style="width:11.5%"></i></div></div><div class="tappa"><div class="tk"><span>Fatturato</span><span class="tnum"><b>&#8364;96.350,00</b> / &#8364;1.000.000 &#183; 10%</span></div><div class="bar"><i style="width:9.6%"></i></div></div></div>
+        <div class="tappe"><div class="tappa"><div class="tk"><span>Spesa ads</span><span class="tnum"><b>&#8364;12.594,22</b> / &#8364;125.650 &#183; 10%</span></div><div class="bar"><i style="width:10.0%"></i></div></div><div class="tappa"><div class="tk"><span>Lead</span><span class="tnum"><b>660</b> / 4.591 &#183; 14%</span></div><div class="bar"><i style="width:14.4%"></i></div></div><div class="tappa"><div class="tk"><span>Demo di acquisizione presentate</span><span class="tnum"><b>113</b> / 829 &#183; 14%</span></div><div class="bar"><i style="width:13.6%"></i></div></div><div class="tappa"><div class="tk"><span>Vendite totali, nuovi e rinnovi</span><span class="tnum"><b>29</b> / 253 &#183; 11%</span></div><div class="bar"><i style="width:11.5%"></i></div></div><div class="tappa"><div class="tk"><span>Fatturato</span><span class="tnum"><b>&#8364;96.350,00</b> / &#8364;1.000.000 &#183; 10%</span></div><div class="bar"><i style="width:9.6%"></i></div></div></div>
       </div>
     </div>
     <div class="card">
@@ -1118,7 +1119,7 @@ table th { color: #A9BBE0; }
         <thead><tr><th>Tappa</th><th>Clienti</th><th>Obiettivo</th><th>Avanzamento</th></tr></thead>
         <tbody id="leve-rows"></tbody>
       </table></div>
-      <div class="foot"><span>4 mesi pieni da agosto a dicembre</span><span class="tot">Ogni leva &#232; alternativa alle altre, non si sommano</span></div>
+      <div class="foot"><span>Clienti oggi e alle tappe del piano</span><span class="tot">Obiettivo: clienti a fine piano</span></div>
     </div>
   </section>
 
@@ -1207,25 +1208,6 @@ table th { color: #A9BBE0; }
       </table></div>
       <div class="foot"><span>15 attivi &#183; 2 in pausa &#183; 2 firmati &#183; 5 churned</span><span class="tot">LTV incassato attivi+firmati <b>&#8364;59.500</b> &#183; MRR contrattualizzato <b>&#8364;13.667</b></span></div>
     </div>
-    <!-- COMPETENZA vs CASSA settembre: fonte Scadenzario+Cashflow col J (Mese competenza) e Bilancio Buyer AME Totale!I25:J25, letti 29/09/2026 -->
-    <div class="tablecard" style="margin-top:13px" id="competenza-cassa-set">
-      <div class="thead-row">
-        <h3>Settembre &#183; competenza contro cassa</h3>
-        <div class="minilegend"><span class="pill firmato">Fatturato di competenza &#8364;30.500</span><span class="pill attivo">Incassato &#8364;26.960</span></div>
-      </div>
-      <div class="tscroll"><table>
-        <thead><tr><th>Contratto firmato a settembre</th><th>Stato</th><th class="num">Competenza (contratto)</th><th class="num">Incassato</th><th class="num">Da incassare</th><th>Prossime rate</th></tr></thead>
-        <tbody>
-          <tr><td class="cname">Alessandro Zaghini</td><td><span class="pill attivo">Attivo</span></td><td class="num">&#8364;4.300</td><td class="num">&#8364;4.300</td><td class="num">&#8364;0</td><td>saldato il 07/10</td></tr>
-          <tr><td class="cname">Marcello Del Gaudio</td><td><span class="pill attivo">Attivo</span></td><td class="num">&#8364;4.800</td><td class="num">&#8364;4.800</td><td class="num">&#8364;0</td><td>pagato per intero il 15/09 &#183; delivery partita il 19/09</td></tr>
-          <tr><td class="cname">Giovanni Caruso</td><td><span class="pill attivo">Attivo</span></td><td class="num">&#8364;9.600</td><td class="num">&#8364;4.800</td><td class="num">&#8364;4.800</td><td>&#8364;4.800 il 25/03/2027</td></tr>
-          <tr><td class="cname">Cosimo Chirico</td><td><span class="pill attivo">Attivo</span></td><td class="num">&#8364;2.200</td><td class="num">&#8364;1.100</td><td class="num">&#8364;1.100</td><td>&#8364;1.100 il 29/10</td></tr>
-          <tr><td class="cname">Marco Pellegatta</td><td><span class="pill attivo">Attivo</span></td><td class="num">&#8364;9.600</td><td class="num">&#8364;4.800</td><td class="num">&#8364;4.800</td><td>incassati il 2/10 (regola del 5) &#183; &#8364;4.800 il 01/03/2027</td></tr>
-          <tr><td class="cname"><b>Totale competenza settembre</b></td><td></td><td class="num"><b>&#8364;30.500</b></td><td class="num"><b>&#8364;17.650</b></td><td class="num"><b>&#8364;12.850</b></td><td></td></tr>
-        </tbody>
-      </table></div>
-      <div class="foot"><span>Incassato settembre &#8364;26.960 = &#8364;17.650 dei contratti di settembre + &#8364;4.300 saldo Ricciarelli (competenza agosto) + &#8364;4.300 saldo Dal Bosco del 1/10 (competenza agosto, regola del 5) + &#8364;500 rata Bosia (competenza giugno) + &#8364;210 percentuale vendite De Lio</span><span class="tot">Competenza fissa alla firma &#183; la cassa segue le rate</span></div>
-    </div>
   </section>
 
   <!-- ============ VENDITE ============ -->
@@ -1242,7 +1224,7 @@ table th { color: #A9BBE0; }
         <div class="funnel" id="funnel"></div>
       </div>
       <div class="card">
-        <div class="chead"><div><h3>Semafori funnel</h3><div class="csub">medie tutte le settimane vs soglia</div></div></div>
+        <div class="chead"><div><h3>Semafori funnel</h3><div class="csub">medie della Scorecard contro le soglie canoniche (config/soglie_funnel.json)</div></div></div>
         <div class="statlist" id="semafori"></div>
       </div>
     </div>
@@ -1289,7 +1271,7 @@ table th { color: #A9BBE0; }
     <div class="kpis">
       <div class="kpi"><span class="rail amber"></span><div class="lab">Da incassare</div><div class="val amber tnum">&#8364;19.550</div><div class="sub">8 rate nei prossimi 90 giorni (Caruso 25/12 &#183; Bosia 30/12 &#183; Tocci 4/1 &#183; Ferrigno 25/1 &#183; Bosia 30/1 &#183; Bianchini 2/2 &#183; Bosia 28/2 &#183; Pellegatta 1/3) &#183; 10 aperte in tutto, &#8364;25.400</div></div>
       <div class="kpi"><span class="rail jade"></span><div class="lab">Prossimo incasso</div><div class="val tnum">&#8364;4.800</div><div class="sub">Caruso &#8364;4.800 &#183; 25 dic</div></div>
-      <div class="kpi"><span class="rail violet"></span><div class="lab">Rinnovi Q4</div><div class="val tnum">7</div><div class="sub">Chirico 6/1, Micheloni 4/2, Capuano 10/2, Drago 23/2, De Leonardis 24/2, Pentassuglia 24/2, La Corte 3/3</div></div>
+      <div class="kpi"><span class="rail violet"></span><div class="lab">Rinnovi a 90 giorni</div><div class="val tnum">7</div><div class="sub">Chirico 6/1, Micheloni 4/2, Capuano 10/2, Drago 23/2, De Leonardis 24/2, Pentassuglia 24/2, La Corte 3/3</div></div>
       <div class="kpi"><span class="rail jade"></span><div class="lab">Rate scadute</div><div class="val tnum">0</div><div class="sub">nessuna rata oltre la scadenza (le annullate non contano)</div></div>
     </div>
     <!-- RETENTION-START (scritto da motore/retention.py --commit, non modificare a mano) -->
@@ -1297,7 +1279,7 @@ table th { color: #A9BBE0; }
       <div class="kpi"><span class="rail red"></span><div class="lab">Tasso di rinnovo</div><div class="val red tnum">33%</div><div class="sub">su 10 clienti ne restano <b>3.3</b></div></div>
       <div class="kpi"><span class="rail red"></span><div class="lab">Churn</div><div class="val tnum">67%</div><div class="sub">2 persi su 24 clienti</div></div>
       <div class="kpi"><span class="rail slate"></span><div class="lab">Rinnovi pagati</div><div class="val tnum">1</div><div class="sub">piu' 0 cicli prepagati (semestrali e annuali) &#183; 3 decisioni maturate</div></div>
-      <div class="kpi"><span class="rail amber"></span><div class="lab">Prossima scadenza</div><div class="val tnum">20/11/2026</div><div class="sub">il prossimo cliente al bivio del rinnovo</div></div>
+      <div class="kpi"><span class="rail amber"></span><div class="lab">Prossima scadenza</div><div class="val tnum">06/01/2027</div><div class="sub">il prossimo cliente al bivio del rinnovo</div></div>
     </div>
     <!-- RETENTION-END -->
     <div class="grid2" style="align-items:start">
@@ -1394,7 +1376,7 @@ function drawMRR(){
 function drawClienti(){
   const data=[{m:"Mag",v:2},{m:"Giu",v:2},{m:"Lug",v:5},{m:"Ago",v:6},{m:"Set",v:9},{m:"Ott",v:12},{m:"Nov",v:14},{m:"Dic",v:15}];
   const svg=clear("chart-clienti");if(!svg)return;
-  const W=940,H=190,L=40,R=16,T=16,B=28,w=W-L-R,h=H-T-B,max=19,ticks=[0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19];
+  const W=940,H=190,L=40,R=16,T=16,B=28,w=W-L-R,h=H-T-B,max=20,ticks=[0,5,10,15,20];
   const y=v=>T+h-h*v/max,band=w/data.length,bw=Math.min(90,band*0.5);
   ticks.forEach(t=>{const yy=y(t);svg.appendChild(el("line",{x1:L,y1:yy,x2:W-R,y2:yy,class:"gl"}));svg.appendChild(el("text",{x:L-8,y:yy+3.5,class:"axv","text-anchor":"end"},t));});
   data.forEach((p,i)=>{const cx=L+band*i+band/2,top=y(p.v),bh=y(0)-top,last=i===data.length-1;
@@ -1460,12 +1442,12 @@ function renderFunnel(){
 function renderSemafori(){
   const host=clear("semafori");if(!host)return;
   const rows=[
-    {k:"CR lead \u2192 2\u00b0 apt",v:"34,3%",t:"soglia 18%",s:"good"},
-    {k:"CR 2\u00b0 \u2192 3\u00b0 apt",v:"59,6%",t:"soglia 61%",s:"good"},
-    {k:"Show rate discovery",v:"59,6%",t:"soglia 60%",s:"good"},
-    {k:"Show rate demo",v:"65,8%",t:"soglia 70%",s:"good"},
-    {k:"Close rate discovery",v:"11,7%",t:"soglia 25%",s:"bad"},
-    {k:"Close rate demo",v:"19,6%",t:"soglia 30%",s:"bad"},
+    {k:"CR lead \u2192 2\u00b0 apt",v:"34,3%",t:"soglia 28,4%",s:"good"},
+    {k:"CR 2\u00b0 \u2192 3\u00b0 apt",v:"59,6%",t:"soglia 64%",s:"bad"},
+    {k:"Show rate discovery",v:"59,6%",t:"soglia 60%",s:"bad"},
+    {k:"Show rate demo",v:"65,8%",t:"soglia 64%",s:"good"},
+    {k:"Close rate discovery",v:"11,7%",t:"soglia 12,8%",s:"bad"},
+    {k:"Close rate demo",v:"19,6%",t:"soglia 20%",s:"bad"},
   ];
   const lab={good:"OK",warn:"Attenzione",bad:"Sotto"};
   rows.forEach(r=>{const d=document.createElement("div");d.className="statrow";
@@ -1699,12 +1681,7 @@ const DIR_ROWS=[
 /* DIREZIONE-JS-END */
 function renderDirezione(){
   const host=clear("direzione-rows");if(!host)return;
-  const rows=DIR_ROWS.concat([
-    {k:"Limite fisico prima firma",t:"&#8364;2.400 = 3.000 &#8722; 300 venditore &#8722; 300 CSM. Sopra, il primo contratto va in perdita",v:"&#8364;2.400",s:"warn"},
-    {k:"CPL in uso",t:"&#8364;22 contro &#8364;58 sostenibili",v:"38%",s:"warn"},
-    {k:"Show rate",t:"40% contro target 70% &#183; a 70% il CPL max sale a &#8364;102",v:"40%",s:"bad"},
-    {k:"Budget acquisizione Set-Nov",t:"&#8364;5.250 previsti contro &#8364;28,4k che circa 18 clienti giustificherebbero",v:"18%",s:"bad"},
-  ]);
+  const rows=DIR_ROWS;
   const lab={good:"Sopra",warn:"Spazio libero",bad:"Sotto"};
   rows.forEach(r=>{const d=document.createElement("div");d.className="statrow";
     d.innerHTML=`<span class="sk">${r.k}<br><span class="st">${r.t}</span></span><span class="sv">${r.v}</span><span class="chip ${r.s}">${lab[r.s]}</span>`;
@@ -1795,7 +1772,7 @@ function renderCrescita(){drawFatturato();drawMRR();drawClienti();renderClientTa
 function renderVendite(){renderFunnel();renderSemafori();
   /* 14/08/2026: lead 63→57, CR 7,9→8,8 (fonte: tab Venditori — Riepilogo) */
   /* 02/10/2026: Carlo fatturato 500→4.800, saldo Dal Bosco 4.300 del 1/10 (fonte: Lista Clienti, memoria Dal Bosco) */
-  renderSeller("seller-michele",{name:"Michele",role:"Venditore · cumulativo (non solo lug)",chiusi:19,fatt:59450,lead:448,show:"153 / 257",cr:4.2});
+  renderSeller("seller-michele",{name:"Michele",role:"Venditore · cumulativo da aprile 2026",chiusi:19,fatt:59450,lead:448,show:"153 / 257",cr:4.2});
   renderSeller("seller-carlo",{name:"Carlo",role:"Trasferito a CSM \u00b7 23/7 \u00b7 1 chiusura extra (Dal Bosco, 27/8, semestrale 4.800: acconto 500 + saldo 4.300 il 1/10)",chiusi:1,fatt:4800,lead:51,show:"15 / 24",cr:2,transition:true});
   renderSeller("seller-alberto",{name:"Alberto",role:"Venditore \u00b7 dal 1/12/2026",chiusi:0,fatt:0,lead:0,show:"3 / 6",cr:0});
   drawVenditeTrend();}
@@ -1851,28 +1828,29 @@ matchMedia("(prefers-color-scheme:dark)").addEventListener("change",redraw);
   --navy: #0E2454 !important;
   --navy2: #1A3A80 !important;
   --blue: #6EA8FF !important;
-  --accent2: #8FB3FF !important;
-  --violet: #8FB3FF !important;
-  --green: #4FD1A1 !important;
-  --jade: #4FD1A1 !important;
-  --good: #4FD1A1 !important;
-  --ok: #4FD1A1 !important;
-  --amber: #F5B942 !important;
-  --warn: #F5B942 !important;
-  --serious: #FF9A6B !important;
-  --red: #FF7A59 !important;
-  --crit: #FF7A59 !important;
+  --accent2: #E6EDFA !important;
+  --violet: #E6EDFA !important;
+  --green: #9EC1FF !important;
+  --jade: #9EC1FF !important;
+  --good: #9EC1FF !important;
+  --ok: #9EC1FF !important;
+  --amber: #D4A537 !important;
+  --warn: #D4A537 !important;
+  --serious: #E8BC2E !important;
+  --red: #FFD21F !important;
+  --crit: #FFD21F !important;
+  --bad: #FFD21F !important;
   --shadow: 0 10px 30px rgba(0,0,0,.30) !important;
   --shadow-lg: 0 16px 40px rgba(0,0,0,.35) !important;
   --surface-2: rgba(52,98,196,.45) !important;
   --panel-2: rgba(52,98,196,.45) !important;
   --text: #F3F6FD !important;
-  --green-ink: #4FD1A1 !important;
-  --amber-soft: rgba(245,185,66,.16) !important;
-  --gold-soft: rgba(245,185,66,.16) !important;
-  --jade-soft: rgba(79,209,161,.16) !important;
-  --green-soft: rgba(79,209,161,.16) !important;
-  --red-soft: rgba(255,122,89,.16) !important;
+  --green-ink: #9EC1FF !important;
+  --amber-soft: rgba(212,165,55,.16) !important;
+  --gold-soft: rgba(212,165,55,.16) !important;
+  --jade-soft: rgba(158,193,255,.16) !important;
+  --green-soft: rgba(158,193,255,.16) !important;
+  --red-soft: rgba(255,210,31,.16) !important;
   --blue-soft: rgba(110,168,255,.16) !important;
   --border-strong: rgba(150,190,255,.32) !important;
   --line-2: rgba(150,190,255,.32) !important;
