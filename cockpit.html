@@ -1129,7 +1129,7 @@ table th { color: #A9BBE0; }
       <div class="kpi"><span class="rail jade"></span><div class="lab">MRR attivo</div><div class="val jade tnum">&#8364;11.867</div><div class="sub">15 clienti che pagano ora</div></div>
       <!-- STORICO-CONTR-START --><div class="kpi"><span class="rail blue"></span><div class="lab">MRR contrattualizzato</div><div class="val blue tnum">&#8364;13.667</div><div class="sub">MRR attivo + 2 clienti firmati, non ancora in delivery</div></div><!-- STORICO-CONTR-END -->
       <div class="kpi" id="kpi-incassato-cash"><span class="rail amber"></span><div class="lab">Incassato cash dicembre</div><div class="val tnum">&#8364;3.150</div><div class="sub">per cassa &#183; regola del 5 &#183; fonte Bilancio</div></div>
-      <div class="kpi" id="kpi-investito-ads"><span class="rail amber"></span><div class="lab">Investito ads dicembre</div><div class="val tnum">&#8364;762</div><div class="sub">dal 06/12 al 05/01 &#183; regola del 5 &#183; Meta, hiring escluso</div></div>
+      <div class="kpi" id="kpi-investito-ads"><span class="rail amber"></span><div class="lab">Investito ads dicembre</div><div class="val tnum">&#8364;789</div><div class="sub">dal 06/12 al 05/01 &#183; regola del 5 &#183; Meta, hiring escluso</div></div>
       <!-- STORICO-VERSO-START --><div class="kpi"><span class="rail jade"></span><div class="lab">Verso 91 clienti</div><div class="val tnum">16,5%</div><div class="bar"><i style="width:16.5%"></i></div></div><!-- STORICO-VERSO-END -->
     </div>
     <div style="font-size:11px;letter-spacing:.09em;text-transform:uppercase;color:var(--faint);font-weight:700;margin:22px 2px 11px">Essenziali CEO</div>
@@ -1443,11 +1443,11 @@ function renderSemafori(){
   const host=clear("semafori");if(!host)return;
   const rows=[
     {k:"CR lead \u2192 2\u00b0 apt",v:"35,2%",t:"soglia 28,4%",s:"good"},
-    {k:"CR 2\u00b0 \u2192 3\u00b0 apt",v:"56,7%",t:"soglia 64%",s:"bad"},
+    {k:"CR 2\u00b0 \u2192 3\u00b0 apt",v:"57,3%",t:"soglia 64%",s:"bad"},
     {k:"Show rate discovery",v:"61,4%",t:"soglia 60%",s:"good"},
-    {k:"Show rate demo",v:"63,9%",t:"soglia 64%",s:"bad"},
+    {k:"Show rate demo",v:"64,6%",t:"soglia 64%",s:"good"},
     {k:"Close rate discovery",v:"11,2%",t:"soglia 12,8%",s:"bad"},
-    {k:"Close rate demo",v:"19,8%",t:"soglia 20%",s:"bad"},
+    {k:"Close rate demo",v:"19,6%",t:"soglia 20%",s:"bad"},
   ];
   const lab={good:"OK",warn:"Attenzione",bad:"Sotto"};
   rows.forEach(r=>{const d=document.createElement("div");d.className="statrow";
@@ -1536,9 +1536,9 @@ function renderRinnovi(){
 /* ---------- PREVISIONALE 3M ---------- */
 const prev=[
   /* I tre mesi successivi al mese contabile, dal Previsionale 36M pessimistico. */
-  {m:"Gen",nuovi:"2,8",tot:"22,3",incasso:35804,netto:22092,marg:"62%",ads:4223},
-  {m:"Feb",nuovi:"3,1",tot:"25,4",incasso:45054,netto:28825,marg:"64%",ads:4223},
-  {m:"Mar",nuovi:"3,5",tot:"28,9",incasso:47644,netto:30741,marg:"65%",ads:4223},
+  {m:"Gen",nuovi:"-0,2",tot:"19,4",incasso:24346,netto:13613,marg:"56%",ads:4223},
+  {m:"Feb",nuovi:"0,2",tot:"19,6",incasso:29987,netto:17807,marg:"59%",ads:4223},
+  {m:"Mar",nuovi:"0,5",tot:"20,2",incasso:32577,netto:19723,marg:"61%",ads:4223},
 ];
 function drawPrevIncasso(){
   const svg=clear("chart-prev-incasso");if(!svg)return;
