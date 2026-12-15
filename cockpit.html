@@ -1208,14 +1208,14 @@ table th { color: #A9BBE0; }
         <thead><tr><th>Cliente</th><th>Stato</th><th>Pack</th><th class="num">LTV incassato</th><th>Ultimo pag.</th><th>Cliente dal</th><th class="num">MRR</th></tr></thead>
         <tbody id="client-rows"></tbody>
       </table></div>
-      <div class="foot"><span>15 attivi &#183; 2 in pausa &#183; 3 firmati &#183; 5 churned</span><span class="tot">LTV incassato attivi+firmati <b>&#8364;60.000</b> &#183; MRR contrattualizzato <b>&#8364;14.417</b></span></div>
+      <div class="foot"><span>15 attivi &#183; 2 in pausa &#183; 4 firmati &#183; 5 churned</span><span class="tot">LTV incassato attivi+firmati <b>&#8364;60.500</b> &#183; MRR contrattualizzato <b>&#8364;15.217</b></span></div>
     </div>
   </section>
 
   <!-- ============ VENDITE ============ -->
   <section class="view hidden" id="view-vendite" role="tabpanel">
     <div class="kpis">
-      <div class="kpi"><span class="rail blue"></span><div class="lab">MRR nuovo &#183; dic</div><div class="val blue tnum">&#8364;800</div><div class="sub">competenza avvio delivery (regola del 5) &#183; partiti: Bianchini (11/12, &#8364;800) &#183; restano firmati: Ferrigno, Tocci, Reina, il loro MRR entra all&#8217;avvio</div></div>
+      <div class="kpi"><span class="rail blue"></span><div class="lab">MRR nuovo &#183; dic</div><div class="val blue tnum">&#8364;800</div><div class="sub">competenza avvio delivery (regola del 5) &#183; partiti: Bianchini (11/12, &#8364;800) &#183; restano firmati: Ferrigno, Tocci, Reina, Crespi, il loro MRR entra all&#8217;avvio</div></div>
       <div class="kpi" id="kpi-incassato-vendite"><span class="rail jade"></span><div class="lab">Incassato &#183; dic</div><div class="val tnum">&#8364;3.650</div><div class="sub">Fonte: Bilancio Buyer AME, tab Ricavi, mese contabile</div></div>
       <div class="kpi"><span class="rail slate"></span><div class="lab">Chiusure &#183; dic</div><div class="val tnum">1</div><div class="sub">mese dell&#8217;incasso (regola del 5) &#183; fonte KPI Direzione Vendite</div></div>
       <div class="kpi"><span class="rail jade"></span><div class="lab">Close rate demo</div><div class="val tnum">33%</div><div class="sub">1 chiusure su 3 demo &#183; target 20% &#183; sopra soglia</div></div>
@@ -1279,7 +1279,7 @@ table th { color: #A9BBE0; }
     <!-- RETENTION-START (scritto da motore/retention.py --commit, non modificare a mano) -->
     <div class="kpis">
       <div class="kpi"><span class="rail red"></span><div class="lab">Tasso di rinnovo</div><div class="val red tnum">33%</div><div class="sub">su 10 clienti ne restano <b>3.3</b></div></div>
-      <div class="kpi"><span class="rail red"></span><div class="lab">Churn</div><div class="val tnum">67%</div><div class="sub">2 persi su 25 clienti</div></div>
+      <div class="kpi"><span class="rail red"></span><div class="lab">Churn</div><div class="val tnum">67%</div><div class="sub">2 persi su 26 clienti</div></div>
       <div class="kpi"><span class="rail slate"></span><div class="lab">Rinnovi pagati</div><div class="val tnum">1</div><div class="sub">piu' 0 cicli prepagati (semestrali e annuali) &#183; 3 decisioni maturate</div></div>
       <div class="kpi"><span class="rail amber"></span><div class="lab">Prossima scadenza</div><div class="val tnum">06/01/2027</div><div class="sub">il prossimo cliente al bivio del rinnovo</div></div>
     </div>
@@ -1473,7 +1473,7 @@ function renderSeller(id,d){
     </div>`;
 }
 function drawVenditeTrend(){
-  const data=[{m:"Apr",cash:800},{m:"Mag",cash:1700},{m:"Giu",cash:2800},{m:"Lug",cash:14100},{m:"Ago",cash:2140},{m:"Set",cash:26960},{m:"Ott",cash:13350},{m:"Nov",cash:5950},{m:"Dic",cash:3650}];
+  const data=[{m:"Apr",cash:800},{m:"Mag",cash:1700},{m:"Giu",cash:2800},{m:"Lug",cash:14100},{m:"Ago",cash:2140},{m:"Set",cash:26960},{m:"Ott",cash:13350},{m:"Nov",cash:5950},{m:"Dic",cash:4150}];
   const svg=clear("chart-vendite-trend");if(!svg)return;
   const W=940,H=210,L=48,R=16,T=38,B=28,w=W-L-R,h=H-T-B;
   const max=30000,ticks=[0,7500,15000,22500,30000];
