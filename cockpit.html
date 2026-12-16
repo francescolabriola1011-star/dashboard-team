@@ -413,6 +413,7 @@
   <nav class="tabs" role="tablist" aria-label="Viste cockpit">
     <button role="tab" aria-selected="true" data-view="oggi">Oggi</button>
     <button role="tab" aria-selected="false" data-view="obiettivi">Obiettivi</button>
+    <button role="tab" aria-selected="false" data-view="piano">Piano 2027-2029</button>
     <button role="tab" aria-selected="false" data-view="scala">Crescita verso l&#8217;obiettivo</button>
     <button role="tab" aria-selected="false" data-view="vendite">Vendite</button>
     <button role="tab" aria-selected="false" data-view="clienti">Clienti e cassa <span class="cnt" id="cnt-mrr">&#8364;11,9k MRR attivo</span></button>
@@ -1331,6 +1332,89 @@ table th { color: #A9BBE0; }
       <div class="foot"><span id="prev-foot-per">Nov 2026 &#8594; Gen 2027 &#183; Previsionale 36M pessimistico</span><span class="tot" id="prev-foot-net">Netto cumulato a gennaio <b>&#8364;65,4k</b></span></div>
     </div>
   </section>
+
+  <!-- PIANO-START (scritto da motore/brochure_previsione.py) -->
+  <section class="view hidden" id="view-piano" role="tabpanel">
+    <div class="banner"><span class="bi">&#8250;</span><span><b>Piano 2027-2029: ricavi in alto, profitto in basso.</b> Previsionale 36M pessimistico, lo stesso che sta nel Bilancio Buyer, tab Vetrina previsione. Ricavi = tutto l'incassato (clienti nuovi, rinnovi e rate, consulenze). Profitto = ricavi meno ads, collaboratori, struttura, bonus e premi del team. <span id="piano-stato"></span></span></div>
+    <div class="kpis">
+      <div class="kpi"><span class="rail blue"></span><div class="lab">Ricavi 2027</div><div class="val blue tnum" id="piano-k-r"></div><div class="sub">tutto l'incassato dell'anno</div></div>
+      <div class="kpi"><span class="rail amber"></span><div class="lab">Profitto 2027</div><div class="val tnum" id="piano-k-p" style="color:var(--amber)"></div><div class="sub">dopo tutti i costi</div></div>
+      <div class="kpi"><span class="rail jade"></span><div class="lab">Margine 2027</div><div class="val jade tnum" id="piano-k-m"></div><div class="sub">profitto su ricavi</div></div>
+      <div class="kpi"><span class="rail slate"></span><div class="lab">MRR a dicembre 2027</div><div class="val tnum" id="piano-k-mrr"></div><div class="sub" id="piano-k-mrr-sub"></div></div>
+    </div>
+    <div class="card" style="margin-top:13px">
+      <div class="chead"><div><h3>2027 mese per mese &#183; ricavi e profitto</h3><div class="csub">maggio e dicembre: premi del team, il profitto del mese scende</div></div></div>
+      <div class="legend"><span><i class="swatch" style="border-color:var(--blue)"></i>Ricavi</span><span><i class="swatch" style="border-color:var(--amber)"></i>Profitto</span></div>
+      <svg id="chart-piano-mesi" viewBox="0 0 940 270" role="img" aria-label="Ricavi e profitto 2027 mese per mese"></svg>
+    </div>
+    <div class="grid2" style="margin-top:13px">
+      <div class="card">
+        <div class="chead"><div><h3>2027 &#183; 2028 &#183; 2029</h3><div class="csub">ricavi e profitto per anno</div></div></div>
+        <div class="legend"><span><i class="swatch" style="border-color:var(--blue)"></i>Ricavi</span><span><i class="swatch" style="border-color:var(--amber)"></i>Profitto</span></div>
+        <svg id="chart-piano-anni" viewBox="0 0 460 240" role="img" aria-label="Ricavi e profitto per anno"></svg>
+      </div>
+      <div class="card">
+        <div class="chead"><div><h3>MRR a dicembre</h3><div class="csub">ricavo ricorrente mensile a fine anno</div></div></div>
+        <svg id="chart-piano-mrr" viewBox="0 0 460 240" role="img" aria-label="MRR a dicembre per anno"></svg>
+      </div>
+    </div>
+    <div class="tablecard" style="margin-top:13px">
+      <div class="thead-row"><h3>2027, 2028, 2029 a confronto</h3><div class="minilegend">fonte: Trimestrale &#183; Previsionale 36M pessimistico</div></div>
+      <div class="tscroll"><table>
+        <thead><tr><th>Voce</th><th class="num">2027</th><th class="num">2028</th><th class="num">2029</th><th class="num">Crescita 2027-2029</th></tr></thead>
+        <tbody id="piano-rows"></tbody>
+      </table></div>
+      <div class="foot"><span id="piano-foot-mgr"></span></div>
+    </div>
+    <script>
+(function(){
+const P={"stato": "16/12/2026", "mesi": [{"m": "Gen", "r": 24346, "p": 13613, "premi": false}, {"m": "Feb", "r": 29987, "p": 17807, "premi": false}, {"m": "Mar", "r": 32577, "p": 19723, "premi": false}, {"m": "Apr", "r": 24470, "p": 13822, "premi": false}, {"m": "Mag", "r": 28940, "p": 8946, "premi": true}, {"m": "Giu", "r": 27740, "p": 15532, "premi": false}, {"m": "Lug", "r": 29147, "p": 15885, "premi": false}, {"m": "Ago", "r": 30667, "p": 16984, "premi": false}, {"m": "Set", "r": 38290, "p": 21937, "premi": false}, {"m": "Ott", "r": 38409, "p": 21999, "premi": false}, {"m": "Nov", "r": 34547, "p": 18829, "premi": false}, {"m": "Dic", "r": 37647, "p": 11111, "premi": true}], "anni": {"2027": {"incasso": 376767.2157, "fe": 208708.6189, "be": 152553.8366, "cross": 15504.7603, "ads": 62794.0, "collab": 77679.1572, "struttura": 11303.0165, "bonus": 11303.0165, "premi": 17500.0, "costi": 180579.1901, "netto": 196188.0256, "margine": 0.5207, "nuovi": 53.1882, "clienti_dic": 37.9108, "mrr_dic": 32210.9884, "medio_mese": 31397.268, "cac": 1180.6, "roas": 6.0001, "netto_per_ads": 3.1243, "cum_dic": 251648.0256}, "2028": {"incasso": 576037.9472, "fe": 309209.4068, "be": 243506.7647, "cross": 23321.7757, "ads": 96000.0, "collab": 118705.8558, "struttura": 17281.1384, "bonus": 17281.1384, "premi": 50000.0, "costi": 299268.1326, "netto": 276769.8146, "margine": 0.4805, "nuovi": 78.8003, "clienti_dic": 56.0116, "mrr_dic": 46936.8465, "medio_mese": 48003.1623, "cac": 1218.27, "roas": 6.0004, "netto_per_ads": 2.883, "cum_dic": 528417.8401}, "2029": {"incasso": 764387.9993, "fe": 406014.039, "be": 327949.5996, "cross": 30424.3606, "ads": 135600.0, "collab": 157441.254, "struttura": 54406.9486, "bonus": 22931.64, "premi": 0.0, "costi": 370379.8425, "netto": 394008.1568, "margine": 0.5155, "nuovi": 103.4704, "clienti_dic": 74.7871, "mrr_dic": 62516.5751, "medio_mese": 63698.9999, "cac": 1310.52, "roas": 5.6371, "netto_per_ads": 2.9057, "cum_dic": 922425.9969}}, "dm": "set 2029", "soglia": "€ 60.000"};
+const NS="http://www.w3.org/2000/svg",cv=v=>getComputedStyle(document.documentElement).getPropertyValue(v).trim();
+const E=n=>"€ "+Math.round(n).toLocaleString("it-IT"),K=n=>"€"+(n/1000).toLocaleString("it-IT",{maximumFractionDigits:0})+"k";
+const PC=n=>(n*100).toLocaleString("it-IT",{minimumFractionDigits:1,maximumFractionDigits:1})+"%";
+const N1=n=>n.toLocaleString("it-IT",{minimumFractionDigits:1,maximumFractionDigits:1});
+function el(t,a,txt){const e=document.createElementNS(NS,t);for(const k in a)e.setAttribute(k,a[k]);if(txt!=null)e.textContent=txt;return e;}
+function barre(id,et,serie,W,H){const s=document.getElementById(id);if(!s)return;s.innerHTML="";
+  const L=56,R=10,T=26,B=30,max=Math.max(...serie.flatMap(x=>x.v))*1.12,n=et.length,g=(W-L-R)/n,bw=Math.min(34,g/(serie.length+1));
+  const y=v=>T+(H-T-B)*(1-v/max);
+  for(let i=0;i<=4;i++){const v=max*i/4;s.appendChild(el("line",{x1:L,x2:W-R,y1:y(v),y2:y(v),stroke:cv("--line")||"#ccc","stroke-opacity":.5}));
+    s.appendChild(el("text",{x:L-8,y:y(v)+4,"text-anchor":"end",class:"axl"},K(v)));}
+  et.forEach((m,i)=>{const x0=L+g*i+(g-bw*serie.length)/2;
+    serie.forEach((se,j)=>{const v=se.v[i],x=x0+j*bw;
+      s.appendChild(el("rect",{x:x+1,y:y(v),width:bw-2,height:Math.max(0,y(0)-y(v)),rx:3,fill:se.c}));
+      if(se.lab)s.appendChild(el("text",{x:x+bw/2,y:y(v)-6,"text-anchor":"middle",class:"plabel",fill:se.c},K(v)));});
+    s.appendChild(el("text",{x:L+g*i+g/2,y:H-10,"text-anchor":"middle",class:"axl"},m));});}
+function disegna(){
+  const a=P.anni["2027"],set=(i,v)=>{const e=document.getElementById(i);if(e)e.textContent=v;};
+  set("piano-k-r",E(a.incasso));set("piano-k-p",E(a.netto));set("piano-k-m",PC(a.margine));
+  set("piano-k-mrr",E(a.mrr_dic));set("piano-k-mrr-sub",N1(a.clienti_dic)+" clienti attivi, "+Math.round(a.nuovi)+" nuovi nell'anno");
+  set("piano-stato","Stato al "+P.stato+" · Previsionale 36M pessimistico");
+  barre("chart-piano-mesi",P.mesi.map(x=>x.m),[{v:P.mesi.map(x=>x.r),c:cv("--blue")},{v:P.mesi.map(x=>x.p),c:cv("--amber")}],940,270);
+  const Y=["2027","2028","2029"];
+  barre("chart-piano-anni",Y,[{v:Y.map(y=>P.anni[y].incasso),c:cv("--blue"),lab:1},{v:Y.map(y=>P.anni[y].netto),c:cv("--amber"),lab:1}],460,240);
+  barre("chart-piano-mrr",Y,[{v:Y.map(y=>P.anni[y].mrr_dic),c:cv("--jade"),lab:1}],460,240);
+  const tb=document.getElementById("piano-rows");if(!tb)return;tb.innerHTML="";
+  const R=[["Ricavi",null],["Ricavi totali","incasso",E,1,1],["da clienti nuovi","fe",E,1],["da rinnovi e rate","be",E,1],["da consulenze","cross",E,1],
+    ["Costi",null],["Ads","ads",E,1],["Collaboratori","collab",E,1],["Struttura e manager","struttura",E,1],["Bonus","bonus",E,1],["Premi team","premi",E,0],["Costi totali","costi",E,1,1],
+    ["Profitto",null],["Profitto","netto",E,1,2],["Margine","margine",PC,0,2],
+    ["Clienti e MRR",null],["Clienti nuovi nell'anno","nuovi",N1,1],["Clienti attivi a dicembre","clienti_dic",N1,1],["MRR a dicembre","mrr_dic",E,1],["Ricavo medio al mese","medio_mese",E,1],
+    ["Efficienza ads",null],["CAC (ads per cliente nuovo)","cac",E,1],["Ricavi per euro di ads","roas",v=>N1(v)+"x",0],["Profitto per euro di ads","netto_per_ads",v=>N1(v)+"x",0],
+    ["Cumulato",null],["Profitto cumulato da luglio 2026","cum_dic",E,0]];
+  R.forEach(r=>{const tr=document.createElement("tr");
+    if(!r[1]){tr.innerHTML='<td colspan="5" style="font-weight:700;padding-top:12px;color:var(--amber)">'+r[0]+'</td>';tb.appendChild(tr);return;}
+    const v=Y.map(y=>P.anni[y][r[1]]),cr=r[3]&&v[0]?"+"+Math.round((v[2]/v[0]-1)*100)+"%":"";
+    const st=r[4]===2?' style="font-weight:800;font-size:1.05em"':r[4]===1?' style="font-weight:700"':"";
+    tr.innerHTML="<td"+st+">"+r[0]+"</td>"+v.map(x=>'<td class="num tnum"'+st+">"+r[2](x)+"</td>").join("")+'<td class="num tnum">'+cr+"</td>";tb.appendChild(tr);});
+  const tr=document.createElement("tr");const mg=Y.map(y=>P.dm.endsWith(y)||Y.some(b=>b<y&&P.dm.endsWith(b))?"Sales e Delivery Manager":"Nessun manager");
+  tr.innerHTML="<td>Manager in squadra a dicembre</td>"+mg.map(x=>'<td class="num">'+x+"</td>").join("")+"<td></td>";tb.appendChild(tr);
+  set("piano-foot-mgr","I manager entrano col primo mese sopra "+P.soglia+" di MRR: "+P.dm);
+}
+if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",disegna);else disegna();
+document.addEventListener("click",e=>{const b=e.target.closest&&e.target.closest('[data-view="piano"]');if(b)setTimeout(disegna,30);});
+})();
+</script>
+  </section>
+  <!-- PIANO-END -->
 
   <footer class="src">
     <b>Fonti (dati reali letti dai fogli):</b> Lista Clienti AME (Clienti, Scadenzario e Cashflow) &#183; Trimestrale, Previsionale 36M pessimistico &#183; Obiettivi Aziendali &#183; Bilancio Buyer AME (Ricavi) &#183; Sales Manager Weekly Scorecard &#183; KPI Direzione Vendite &#183; KPI Tracker Clienti.<br>
