@@ -1409,7 +1409,8 @@ function disegna(){
   tr.innerHTML="<td>Manager in squadra a dicembre</td>"+mg.map(x=>'<td class="num">'+x+"</td>").join("")+"<td></td>";tb.appendChild(tr);
   set("piano-foot-mgr","I manager entrano col primo mese sopra "+P.soglia+" di MRR: "+P.dm);
 }
-if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",disegna);else disegna();
+function aggancia(){try{GROUPS.piano=["piano"];RENDER.piano=disegna;}catch(e){}disegna();}
+if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",aggancia);else aggancia();
 document.addEventListener("click",e=>{const b=e.target.closest&&e.target.closest('[data-view="piano"]');if(b)setTimeout(disegna,30);});
 })();
 </script>
