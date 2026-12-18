@@ -1433,7 +1433,7 @@ function clear(id){const s=document.getElementById(id);if(s)s.innerHTML="";retur
 
 /* ---------- CRESCITA charts ---------- */
 function drawFatturato(){
-  const data=[{m:"Apr",v:800},{m:"Mag",v:1700},{m:"Giu",v:2800},{m:"Lug",v:14100},{m:"Ago",v:2140},{m:"Set",v:26960},{m:"Ott",v:13350},{m:"Nov",v:5950},{m:"Dic",v:4150}];
+  const data=[{m:"Apr",v:800},{m:"Mag",v:1700},{m:"Giu",v:2800},{m:"Lug",v:14100},{m:"Ago",v:2140},{m:"Set",v:26960},{m:"Ott",v:13350},{m:"Nov",v:5950},{m:"Dic",v:5150}];
   const svg=clear("chart-fatturato");if(!svg)return;
   const W=460,H=220,L=44,R=16,T=14,B=30,w=W-L-R,h=H-T-B,max=35000,ticks=[0,8750,17500,26250,35000];
   const x=i=>L+w*i/(data.length-1),y=v=>T+h-h*v/max;
