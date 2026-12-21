@@ -1135,7 +1135,7 @@ table th { color: #A9BBE0; }
       <div class="kpi"><span class="rail jade"></span><div class="lab">MRR attivo</div><div class="val jade tnum">&#8364;11.867</div><div class="sub">15 clienti che pagano ora</div></div>
       <!-- STORICO-CONTR-START --><div class="kpi"><span class="rail blue"></span><div class="lab">MRR contrattualizzato</div><div class="val blue tnum">&#8364;16.217</div><div class="sub">MRR attivo + 5 clienti firmati, non ancora in delivery</div></div><!-- STORICO-CONTR-END -->
       <div class="kpi" id="kpi-incassato-cash"><span class="rail amber"></span><div class="lab">Incassato cash dicembre</div><div class="val tnum">&#8364;9.950</div><div class="sub">per cassa &#183; regola del 5 &#183; fonte Bilancio</div></div>
-      <div class="kpi" id="kpi-investito-ads"><span class="rail amber"></span><div class="lab">Investito ads dicembre</div><div class="val tnum">&#8364;1.154</div><div class="sub">dal 06/12 al 05/01 &#183; regola del 5 &#183; Meta, hiring escluso</div></div>
+      <div class="kpi" id="kpi-investito-ads"><span class="rail amber"></span><div class="lab">Investito ads dicembre</div><div class="val tnum">&#8364;1.243</div><div class="sub">dal 06/12 al 05/01 &#183; regola del 5 &#183; Meta, hiring escluso</div></div>
       <!-- STORICO-VERSO-START --><div class="kpi"><span class="rail jade"></span><div class="lab">Verso 80 clienti</div><div class="val tnum">18,8%</div><div class="bar"><i style="width:18.8%"></i></div></div><!-- STORICO-VERSO-END -->
     </div>
     <div style="font-size:11px;letter-spacing:.09em;text-transform:uppercase;color:var(--faint);font-weight:700;margin:22px 2px 11px">Essenziali CEO</div>
@@ -1452,21 +1452,21 @@ function drawFatturato(){
 }
 function drawMRR(){
   const months=["Lug","Ago","Set","Ott","Nov","Dic"];
-  const reale=[1500,2717,5834,8967,11067,11867];
+  const reale=[2717,4317,8167,10767,13667,16217];
   const svg=clear("chart-mrr");if(!svg)return;
-  const W=460,H=220,L=44,R=20,T=16,B=30,w=W-L-R,h=H-T-B,max=15000,ticks=[0,3750,7500,11250,15000];
+  const W=460,H=220,L=44,R=20,T=16,B=30,w=W-L-R,h=H-T-B,max=20000,ticks=[0,5000,10000,15000,20000];
   const x=i=>L+w*i/(months.length-1),y=v=>T+h-h*v/max;
   ticks.forEach(t=>{const yy=y(t);svg.appendChild(el("line",{x1:L,y1:yy,x2:W-R,y2:yy,class:"gl"}));svg.appendChild(el("text",{x:L-8,y:yy+3.5,class:"axv","text-anchor":"end"},EURk(t)));});
   let dr="";reale.forEach((v,i)=>{if(v!=null)dr+=(dr?" L ":"M ")+x(i)+" "+y(v);});
   svg.appendChild(el("path",{d:dr,fill:"none",stroke:css("--jade"),"stroke-width":2.8,"stroke-linejoin":"round","stroke-linecap":"round"}));
   months.forEach((m,i)=>svg.appendChild(el("text",{x:x(i),y:H-10,class:"axl","text-anchor":"middle"},m)));
   reale.forEach((v,i)=>{if(v!=null)svg.appendChild(el("circle",{cx:x(i),cy:y(v),r:i===5?4.5:3.5,fill:css("--jade"),class:"dot"}));});
-  svg.appendChild(el("text",{x:x(5),y:y(11867)-11,class:"plabel","text-anchor":"end",fill:css("--jade")},"\u20ac11.867"));
+  svg.appendChild(el("text",{x:x(5),y:y(16217)-11,class:"plabel","text-anchor":"end",fill:css("--jade")},"\u20ac16.217"));
 }
 function drawClienti(){
-  const data=[{m:"Mag",v:2},{m:"Giu",v:2},{m:"Lug",v:5},{m:"Ago",v:6},{m:"Set",v:9},{m:"Ott",v:12},{m:"Nov",v:14},{m:"Dic",v:15}];
+  const data=[{m:"Mag",v:2},{m:"Giu",v:2},{m:"Lug",v:7},{m:"Ago",v:8},{m:"Set",v:12},{m:"Ott",v:14},{m:"Nov",v:17},{m:"Dic",v:20}];
   const svg=clear("chart-clienti");if(!svg)return;
-  const W=940,H=190,L=40,R=16,T=16,B=28,w=W-L-R,h=H-T-B,max=20,ticks=[0,5,10,15,20];
+  const W=940,H=190,L=40,R=16,T=16,B=28,w=W-L-R,h=H-T-B,max=25,ticks=[0,5,10,15,20,25];
   const y=v=>T+h-h*v/max,band=w/data.length,bw=Math.min(90,band*0.5);
   ticks.forEach(t=>{const yy=y(t);svg.appendChild(el("line",{x1:L,y1:yy,x2:W-R,y2:yy,class:"gl"}));svg.appendChild(el("text",{x:L-8,y:yy+3.5,class:"axv","text-anchor":"end"},t));});
   data.forEach((p,i)=>{const cx=L+band*i+band/2,top=y(p.v),bh=y(0)-top,last=i===data.length-1;
@@ -1516,7 +1516,7 @@ function renderFunnel(){
   const host=clear("funnel");if(!host)return;
   /* Mese contabile: settembre. Fonte: Scorecard "Consuntivo mese" F21:K30.
      Aggiornato il 12/09/2026: 29 lead, 5 discovery, 3 demo e 1 chiusura. */
-  const stages=[{k:"Lead",v:42,c:"--blue"},{k:"Discovery",v:14,c:"--violet"},{k:"Demo",v:7,c:"--amber"},{k:"Chiusi",v:3,c:"--jade"}];
+  const stages=[{k:"Lead",v:47,c:"--blue"},{k:"Discovery",v:14,c:"--violet"},{k:"Demo",v:7,c:"--amber"},{k:"Chiusi",v:3,c:"--jade"}];
   /* 25/9/2026: allineati al Report Mensile Acquisizione, tab TOTALE riga Settembre
      (fonte canonica del consuntivo mese). Prima: 80/14/18/2, presi a mano dalla
      Bussola della Scorecard, che non era stata ricopiata dal Report. */
@@ -1581,7 +1581,7 @@ function drawVenditeTrend(){
 
 /* ---------- RATE & RINNOVI ---------- */
 const rate=[
-  /* Scritto da motore/cockpit_statici.py il 20/12/2026 dallo Scadenzario (righe Da incassare). Non modificare a mano. */
+  /* Scritto da motore/cockpit_statici.py il 21/12/2026 dallo Scadenzario (righe Da incassare). Non modificare a mano. */
   {n:"Eugenio Reina",desc:"Pack B CF 3.000 (3+1): pagamento 2 di 3",v:1000,due:"22/12/2026"},
   {n:"Flavio Bosia",desc:"Rinnovo semestrale CF 4.200 (6+1): rata 1/4",v:1050,due:"30/12/2026"},
   {n:"Filippo Tocci",desc:"Trimestrale CF (2.700): pagamento 2 di 2",v:2200,due:"04/01/2027"},
