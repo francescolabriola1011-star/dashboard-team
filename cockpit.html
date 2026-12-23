@@ -1077,12 +1077,12 @@ table th { color: #A9BBE0; }
     <div class="banner"><span class="bi">&#8250;</span><span><b>Economia del cliente e capacità di crescita.</b> Base di calcolo: LTV ufficiale di Scenari 1M (H14), rinnovo a catena 40%. I margini di contribuzione escludono struttura e compenso di Francesco.</span></div>
     <!-- DIREZIONE-KPI-START (scritto da motore/cockpit_orizzonte.py --commit, non modificare a mano) -->
     <div class="kpis">
-      <div class="kpi"><span class="rail jade"></span><div class="lab">Quanto vale un cliente &#183; 1&#176; anno</div><div class="val jade tnum">&#8364;3.152</div><div class="sub">di margine &#183; &#8364;6.372 di incassato, mix nuovi 50/30/20 con rinnovo al 40%. Fonte Scenari 1M</div></div>
-      <div class="kpi"><span class="rail blue"></span><div class="lab">Ritorno su ogni euro di acquisizione</div><div class="val blue tnum">8,9 : 1</div><div class="sub">sano sopra 3 &#183; margine vita prima del CAC &#8364;4.704 (Scenari 1M F14 + B16), diviso il CAC pagato &#8364;530</div></div>
-      <div class="kpi"><span class="rail amber"></span><div class="lab">Spazio non usato per cliente</div><div class="val amber tnum">&#8364;1.038</div><div class="sub">paghiamo &#8364;530, il tetto &#232; &#8364;1.568 = margine di vita del cliente prima del CAC, &#8364;4.704, &#247; 3, per tenere il rapporto 3:1</div></div>
-      <div class="kpi"><span class="rail jade"></span><div class="lab">Quanto vale un cliente &#183; intera vita</div><div class="val jade tnum">&#8364;3.979</div><div class="sub">di margine netto su &#8364;7.588 di margine fatturato &#183; &#8364;263 netti al mese. Fonte Scenari 1M</div></div>
+      <div class="kpi"><span class="rail jade"></span><div class="lab">Quanto vale un cliente &#183; 1&#176; anno</div><div class="val jade tnum">&#8364;2.734</div><div class="sub">di margine, reale &#183; &#8364;4.575 di incassato. valore medio a contratto &#8364;3.348 (Report TOTALE, fatturato competenza &#247; vendite totali), rinnovo osservato 33,3%, mix vero 56/30/15, stack di oggi 77%</div></div>
+      <div class="kpi"><span class="rail blue"></span><div class="lab">Ritorno su ogni euro di acquisizione</div><div class="val blue tnum">4,8 : 1</div><div class="sub">sano sopra 3 &#183; margine vita reale prima del CAC &#8364;3.804, diviso il CAC ads &#8364;789 (Report TOTALE)</div></div>
+      <div class="kpi"><span class="rail amber"></span><div class="lab">Spazio non usato per cliente</div><div class="val amber tnum">&#8364;479</div><div class="sub">paghiamo &#8364;789, il tetto reale &#232; &#8364;1.268 = margine vita reale prima del CAC, &#8364;3.804, &#247; 3. Tetto ufficiale deciso &#8364;1.568</div></div>
+      <div class="kpi"><span class="rail jade"></span><div class="lab">Quanto vale un cliente &#183; intera vita</div><div class="val jade tnum">&#8364;3.015</div><div class="sub">di margine netto, reale, su &#8364;4.940 di incassato &#183; &#8364;228 netti al mese nel 1&#176; anno</div></div>
       <div class="kpi"><span class="rail blue"></span><div class="lab">ROI netto per euro investito &#183; consuntivo</div><div class="val blue tnum">2,98 &#8364;</div><div class="sub">ROI anno, dato reale non da modello. (&#8364;78.750 incassato &#8722; &#8364;38.803 spese totali) &#247; &#8364;13.414 di ads, cio&#232; netto in tasca per euro di ads. Fonte Report Mensile Acquisizione TOTALE. Dicembre da solo 4,94</div></div>
-      <div class="kpi"><span class="rail jade"></span><div class="lab">Rinnovo &#183; osservato vs modello</div><div class="val jade tnum">33% / 40%</div><div class="sub">osservato 33,3% su 27 clienti storici, fonte retention</div></div>
+      <div class="kpi"><span class="rail jade"></span><div class="lab">Rinnovo &#183; osservato vs modello</div><div class="val jade tnum">33% / 40%</div><div class="sub">osservato 33,3%: 1 rinnovi su 3 decisioni maturate, 27 clienti storici. Campione piccolo, fonte retention</div></div>
     </div>
     <!-- DIREZIONE-KPI-END -->
     <div class="grid2">
@@ -1142,13 +1142,13 @@ table th { color: #A9BBE0; }
     <div class="grid3">
       <div class="card">
         <!-- STORICO-UE-START -->
-        <div class="chead"><div><h3>Unit economics</h3><div class="csub">per cliente &#183; mix nuovi 50/30/20, rinnovo al 40% &#183; LTV/CAC = margine vita prima del CAC &#247; CAC</div></div></div>
+        <div class="chead"><div><h3>Unit economics</h3><div class="csub">per cliente, numeri reali &#183; valore medio a contratto &#8364;3.348 (Report TOTALE, fatturato competenza &#247; vendite totali), rinnovo osservato 33,3%, mix vero 56/30/15, stack di oggi 77% &#183; LTV/CAC = margine vita prima del CAC &#247; CAC</div></div></div>
         <div class="statlist">
-          <div class="statrow"><span class="sk">CAC &#183; costo acquisizione</span><span class="sv">&#8364;530</span><span class="st">Unit Economics</span></div>
-          <div class="statrow"><span class="sk">Tetto CAC a 3:1</span><span class="sv">&#8364;1.568</span><span class="chip good">34% usato</span></div>
-          <div class="statrow"><span class="sk">LTV ufficiale &#183; incasso</span><span class="sv">&#8364;7.588</span><span class="st">vita intera</span></div>
-          <div class="statrow"><span class="sk">Margine vita &#183; dopo il CAC</span><span class="sv">&#8364;3.979</span><span class="st">Scenari 1M</span></div>
-          <div class="statrow"><span class="sk">LTV / CAC</span><span class="sv">8,9 : 1</span><span class="chip good">Sano</span></div>
+          <div class="statrow"><span class="sk">CAC ads &#183; consuntivo</span><span class="sv">&#8364;789</span><span class="st">Report TOTALE</span></div>
+          <div class="statrow"><span class="sk">Tetto CAC a 3:1 &#183; reale</span><span class="sv">&#8364;1.268</span><span class="chip good">62% usato</span></div>
+          <div class="statrow"><span class="sk">Incasso vita &#183; reale</span><span class="sv">&#8364;4.940</span><span class="st">vita intera</span></div>
+          <div class="statrow"><span class="sk">Margine vita &#183; dopo il CAC</span><span class="sv">&#8364;3.015</span><span class="st">reale</span></div>
+          <div class="statrow"><span class="sk">LTV / CAC</span><span class="sv">4,8 : 1</span><span class="chip good">Sano</span></div>
           <div class="statrow"><span class="sk">Payback CAC</span><span class="sv">Immediato</span><span class="st">incasso upfront</span></div>
         </div>
         <!-- STORICO-UE-END -->
@@ -1772,15 +1772,15 @@ function renderOrizzonte(){drawOrizzonte();renderCalcOrizzonte();renderAgenda();
    Unit Economics sez. 5-8). Qui non si ricalcola niente: si confrontano i
    numeri veri con la soglia corrispondente e si dice se siamo sopra o sotto. */
 /* DIREZIONE-JS-START (scritto da motore/cockpit_orizzonte.py --commit, non modificare a mano) */
-const DIR = {prima:1780,rinnovi:1441,rinnN:"0,62",cac:530,
+const DIR = {prima:1780,rinnovi:1441,rinnN:"0,62",cac:789,
   pPrima:"55%",pRinn:"45%"};
 const DIR_ROWS=[
-  {k:"Ritorno sull&#8217;acquisizione",t:"8,9 : 1 contro il minimo sano di 3 : 1 &#183; margine vita prima del CAC 4.704 &#247; CAC pagato 530",v:"8,9",s:"good"},
-  {k:"CAC pagato",t:"&#8364;530 contro il tetto di &#8364;1.568, cio&#232; il CAC a rapporto 3:1 (margine di vita del cliente prima del CAC, 4.704, &#247; 3), non il pareggio",v:"34%",s:"warn"},
-  {k:"Margine netto per cliente &#183; mensile",t:"&#8364;263 al mese &#183; Scenari 1M, margine LTV annuo netto &#247; 12",v:"&#8364;263",s:"good"},
+  {k:"Ritorno sull&#8217;acquisizione",t:"4,8 : 1 contro il minimo sano di 3 : 1 &#183; margine vita reale prima del CAC 3.804 &#247; CAC ads 789",v:"4,8",s:"good"},
+  {k:"CAC pagato",t:"&#8364;789 (Report TOTALE, CAC ads) contro il tetto reale di &#8364;1.268 = margine vita reale prima del CAC &#247; 3; tetto ufficiale deciso &#8364;1.568",v:"62%",s:"warn"},
+  {k:"Margine netto per cliente &#183; mensile",t:"&#8364;228 al mese &#183; margine reale del primo anno &#247; 12",v:"&#8364;228",s:"good"},
   {k:"ROI netto per euro investito &#183; consuntivo",t:"ROI anno: (&#8364;78.750 incassato &#8722; &#8364;38.803 spese totali) &#247; &#8364;13.414 ads &#183; fonte Report Mensile Acquisizione TOTALE &#183; dicembre 4,94",v:"2,98 &#8364;",s:"good"},
-  {k:"Margine netto per cliente &#183; annuale",t:"&#8364;3.152 nel primo anno &#183; Scenari 1M, al netto di venditore, CSM e ads",v:"&#8364;3.152",s:"good"},
-  {k:"Tasso di rinnovo",t:"33,3% osservato contro il 40% del modello",v:"33%",s:"bad"},
+  {k:"Margine netto per cliente &#183; annuale",t:"&#8364;2.734 nel primo anno, reale, al netto di venditore, CSM, bonus e CAC ads",v:"&#8364;2.734",s:"good"},
+  {k:"Tasso di rinnovo",t:"33,3% osservato (1 rinnovi su 3 decisioni) contro il 40% del modello",v:"33%",s:"bad"},
 ];
 /* DIREZIONE-JS-END */
 function renderDirezione(){
