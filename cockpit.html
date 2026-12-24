@@ -1452,7 +1452,7 @@ function drawFatturato(){
 }
 function drawMRR(){
   const months=["Lug","Ago","Set","Ott","Nov","Dic"];
-  const reale=[2717,4317,8167,10767,13667,16217];
+  const reale=[2717,4317,8167,10767,13667,12617];
   const svg=clear("chart-mrr");if(!svg)return;
   const W=460,H=220,L=44,R=20,T=16,B=30,w=W-L-R,h=H-T-B,max=20000,ticks=[0,5000,10000,15000,20000];
   const x=i=>L+w*i/(months.length-1),y=v=>T+h-h*v/max;
@@ -1461,10 +1461,10 @@ function drawMRR(){
   svg.appendChild(el("path",{d:dr,fill:"none",stroke:css("--jade"),"stroke-width":2.8,"stroke-linejoin":"round","stroke-linecap":"round"}));
   months.forEach((m,i)=>svg.appendChild(el("text",{x:x(i),y:H-10,class:"axl","text-anchor":"middle"},m)));
   reale.forEach((v,i)=>{if(v!=null)svg.appendChild(el("circle",{cx:x(i),cy:y(v),r:i===5?4.5:3.5,fill:css("--jade"),class:"dot"}));});
-  svg.appendChild(el("text",{x:x(5),y:y(16217)-11,class:"plabel","text-anchor":"end",fill:css("--jade")},"\u20ac16.217"));
+  svg.appendChild(el("text",{x:x(5),y:y(12617)-11,class:"plabel","text-anchor":"end",fill:css("--jade")},"\u20ac12.617"));
 }
 function drawClienti(){
-  const data=[{m:"Mag",v:2},{m:"Giu",v:2},{m:"Lug",v:7},{m:"Ago",v:8},{m:"Set",v:12},{m:"Ott",v:14},{m:"Nov",v:17},{m:"Dic",v:20}];
+  const data=[{m:"Mag",v:2},{m:"Giu",v:2},{m:"Lug",v:7},{m:"Ago",v:8},{m:"Set",v:12},{m:"Ott",v:14},{m:"Nov",v:17},{m:"Dic",v:16}];
   const svg=clear("chart-clienti");if(!svg)return;
   const W=940,H=190,L=40,R=16,T=16,B=28,w=W-L-R,h=H-T-B,max=25,ticks=[0,5,10,15,20,25];
   const y=v=>T+h-h*v/max,band=w/data.length,bw=Math.min(90,band*0.5);
@@ -1535,7 +1535,7 @@ function renderFunnel(){
 function renderSemafori(){
   const host=clear("semafori");if(!host)return;
   const rows=[
-    {k:"CR lead \u2192 2\u00b0 apt",v:"35,9%",t:"soglia 28,4%",s:"good"},
+    {k:"CR lead \u2192 2\u00b0 apt",v:"35,8%",t:"soglia 28,4%",s:"good"},
     {k:"CR 2\u00b0 \u2192 3\u00b0 apt",v:"58,3%",t:"soglia 61%",s:"bad"},
     {k:"Show rate discovery",v:"63,2%",t:"soglia 60%",s:"good"},
     {k:"Show rate demo",v:"67,3%",t:"soglia 64%",s:"good"},
@@ -1876,7 +1876,7 @@ function renderCrescita(){drawFatturato();drawMRR();drawClienti();renderClientTa
 function renderVendite(){renderFunnel();renderSemafori();
   /* 14/08/2026: lead 63→57, CR 7,9→8,8 (fonte: tab Venditori — Riepilogo) */
   /* 02/10/2026: Carlo fatturato 500→4.800, saldo Dal Bosco 4.300 del 1/10 (fonte: Lista Clienti, memoria Dal Bosco) */
-  renderSeller("seller-michele",{name:"Michele",role:"Venditore · cumulativo da aprile 2026",chiusi:23,fatt:67250,lead:470,show:"168 / 264",cr:4.9});
+  renderSeller("seller-michele",{name:"Michele",role:"Venditore · cumulativo da aprile 2026",chiusi:23,fatt:67250,lead:471,show:"168 / 264",cr:4.9});
   renderSeller("seller-carlo",{name:"Carlo",role:"Trasferito a CSM \u00b7 23/7 \u00b7 1 chiusura extra (Dal Bosco, 27/8, semestrale 4.800: acconto 500 + saldo 4.300 il 1/10)",chiusi:1,fatt:4800,lead:51,show:"15 / 24",cr:2,transition:true});
   renderSeller("seller-alberto",{name:"Alberto",role:"Venditore \u00b7 dal 1/12/2026",chiusi:0,fatt:0,lead:0,show:"4 / 8",cr:0});
   drawVenditeTrend();}
