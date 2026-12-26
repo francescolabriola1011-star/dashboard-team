@@ -1135,7 +1135,7 @@ table th { color: #A9BBE0; }
       <div class="kpi"><span class="rail jade"></span><div class="lab">MRR attivo</div><div class="val jade tnum">&#8364;12.617</div><div class="sub">16 clienti che pagano ora</div></div>
       <!-- STORICO-CONTR-START --><div class="kpi"><span class="rail blue"></span><div class="lab">MRR attivo + firmato</div><div class="val blue tnum">&#8364;16.217</div><div class="sub">attivo &#8364;12.617 + 4 clienti firmati, non ancora in delivery</div></div><!-- STORICO-CONTR-END -->
       <div class="kpi" id="kpi-incassato-cash"><span class="rail amber"></span><div class="lab">Incassato cash dicembre</div><div class="val tnum">&#8364;10.950</div><div class="sub">per cassa &#183; regola del 5 &#183; fonte Bilancio</div></div>
-      <div class="kpi" id="kpi-investito-ads"><span class="rail amber"></span><div class="lab">Investito ads dicembre</div><div class="val tnum">&#8364;1.590</div><div class="sub">dal 06/12 al 05/01 &#183; regola del 5 &#183; Meta, hiring escluso</div></div>
+      <div class="kpi" id="kpi-investito-ads"><span class="rail amber"></span><div class="lab">Investito ads dicembre</div><div class="val tnum">&#8364;1.622</div><div class="sub">dal 06/12 al 05/01 &#183; regola del 5 &#183; Meta, hiring escluso</div></div>
       <!-- STORICO-VERSO-START --><div class="kpi"><span class="rail jade"></span><div class="lab">Verso 80 clienti</div><div class="val tnum">20,0%</div><div class="bar"><i style="width:20.0%"></i></div></div><!-- STORICO-VERSO-END -->
     </div>
     <div style="font-size:11px;letter-spacing:.09em;text-transform:uppercase;color:var(--faint);font-weight:700;margin:22px 2px 11px">Essenziali CEO</div>
@@ -1516,7 +1516,7 @@ function renderFunnel(){
   const host=clear("funnel");if(!host)return;
   /* Mese contabile: settembre. Fonte: Scorecard "Consuntivo mese" F21:K30.
      Aggiornato il 12/09/2026: 29 lead, 5 discovery, 3 demo e 1 chiusura. */
-  const stages=[{k:"Lead",v:57,c:"--blue"},{k:"Discovery",v:19,c:"--violet"},{k:"Demo",v:10,c:"--amber"},{k:"Chiusi",v:4,c:"--jade"}];
+  const stages=[{k:"Lead",v:61,c:"--blue"},{k:"Discovery",v:19,c:"--violet"},{k:"Demo",v:10,c:"--amber"},{k:"Chiusi",v:4,c:"--jade"}];
   /* 25/9/2026: allineati al Report Mensile Acquisizione, tab TOTALE riga Settembre
      (fonte canonica del consuntivo mese). Prima: 80/14/18/2, presi a mano dalla
      Bussola della Scorecard, che non era stata ricopiata dal Report. */
@@ -1581,7 +1581,7 @@ function drawVenditeTrend(){
 
 /* ---------- RATE & RINNOVI ---------- */
 const rate=[
-  /* Scritto da motore/cockpit_statici.py il 25/12/2026 dallo Scadenzario (righe Da incassare). Non modificare a mano. */
+  /* Scritto da motore/cockpit_statici.py il 26/12/2026 dallo Scadenzario (righe Da incassare). Non modificare a mano. */
   {n:"Flavio Bosia",desc:"Rinnovo semestrale CF 4.200 (6+1): rata 1/4",v:1050,due:"30/12/2026"},
   {n:"Filippo Tocci",desc:"Trimestrale CF (2.700): pagamento 2 di 2",v:2200,due:"04/01/2027"},
   {n:"Luca Bernetti",desc:"Trimestrale CF 3.000: pagamento 2 di 3",v:1000,due:"20/01/2027"},
