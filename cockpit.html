@@ -1533,11 +1533,11 @@ function renderSemafori(){
   const host=clear("semafori");if(!host)return;
   const rows=[
     {k:"CR lead \u2192 2\u00b0 apt",v:"35,3%",t:"soglia 28,4%",s:"good"},
-    {k:"CR 2\u00b0 \u2192 3\u00b0 apt",v:"58%",t:"soglia 61%",s:"bad"},
+    {k:"CR 2\u00b0 \u2192 3\u00b0 apt",v:"57,4%",t:"soglia 61%",s:"bad"},
     {k:"Show rate discovery",v:"63,5%",t:"soglia 60%",s:"good"},
-    {k:"Show rate demo",v:"67,3%",t:"soglia 64%",s:"good"},
+    {k:"Show rate demo",v:"67,1%",t:"soglia 64%",s:"good"},
     {k:"Close rate discovery",v:"12,8%",t:"soglia 12,8%",s:"good"},
-    {k:"Close rate demo",v:"22%",t:"soglia 20%",s:"good"},
+    {k:"Close rate demo",v:"22,2%",t:"soglia 20%",s:"good"},
   ];
   const lab={good:"OK",warn:"Attenzione",bad:"Sotto"};
   rows.forEach(r=>{const d=document.createElement("div");d.className="statrow";
